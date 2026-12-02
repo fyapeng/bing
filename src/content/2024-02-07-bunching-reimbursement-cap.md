@@ -85,7 +85,7 @@ $$\begin{aligned}C_{n}(1+I[n>R]\frac{\hat{B}}{\sum_{\infty}^{n=R+1}C_{n}}) & =\s
 
 从而得到估计：
 
-$$\Delta\hat{m^{∗}}=\hat{B}/\overset{^}{h_{0}(m^{∗})}=\frac{\hat{B}}{\sum_{R}^{d=-R}\hat{C_{d}}/(2R+1)}$$
+$$\Delta\hat{m^{∗}}=\hat{B}/\hat{h_{0}(m^{∗})}=\frac{\hat{B}}{\sum_{R}^{d=-R}\hat{C_{d}}/(2R+1)}$$
 
 $$\hat{\alpha}=ln(\frac{\Delta\hat{m^{∗}}}{m^{∗}}+1)/ln(\frac{2-c^{0}}{2-c^{1}})$$
 

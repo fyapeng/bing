@@ -201,13 +201,13 @@ $$Y_{iℎt}=\alpha_{ℎ}+\eta_{t}+I_{i}+\rho_{1}I_{i}D_{ℎ}Post_{t}+\rho_{2}D_{
 
 ### 倒 U 型检验
 
-文章还检验手术概率与收费差异之间的非线性关系。由于患者只观察到实际选择治疗的费用，而没有同时观察到另一种治疗的反事实费用，作者先用收费回归构造手术和非手术治疗之间的预测收费差异  $\overset{^}{\Delta T}_{iℎq}$ 。
+文章还检验手术概率与收费差异之间的非线性关系。由于患者只观察到实际选择治疗的费用，而没有同时观察到另一种治疗的反事实费用，作者先用收费回归构造手术和非手术治疗之间的预测收费差异  $\hat{\Delta T}_{iℎq}$ 。
 
 随后估计：
 
-$$Pr(s_{i}=1)=\Phi(\alpha_{ℎ}+\eta_{q}+\pi_{1}X_{i}+\pi_{2}y_{i}\overset{^}{\Delta T}_{iℎq}+\pi_{3}\overset{^}{\Delta T}_{ 2}^{iℎq}+\pi_{4}\overset{^}{\Delta T}_{ 3}^{iℎq}+\pi_{5}\overset{^}{\Delta T}_{iℎq})$$
+$$Pr(s_{i}=1)=\Phi(\alpha_{ℎ}+\eta_{q}+\pi_{1}X_{i}+\pi_{2}y_{i}\hat{\Delta T}_{iℎq}+\pi_{3}\hat{\Delta T}_{ 2}^{iℎq}+\pi_{4}\hat{\Delta T}_{ 3}^{iℎq}+\pi_{5}\hat{\Delta T}_{iℎq})$$
 
-其中， $\Phi$  是标准正态分布函数， $y_{i}\overset{^}{\Delta T}_{iℎq}$  是患者相对自付价格。由于预测收费差异可能受未观测患者特征影响，作者使用政策变化及其与患者特征的交互作为工具变量。
+其中， $\Phi$  是标准正态分布函数， $y_{i}\hat{\Delta T}_{iℎq}$  是患者相对自付价格。由于预测收费差异可能受未观测患者特征影响，作者使用政策变化及其与患者特征的交互作为工具变量。
 
 估计结果支持倒 U 型关系：当利益冲突较弱时，手术概率随收费差异上升；当收费差异超过一定阈值后，手术概率反而下降。
 
@@ -235,15 +235,15 @@ $$c_{∗}^{i}(X_{iℎq},y_{i},\Delta T_{iℎq},\varepsilon_{i})=max{-\lambda^{-1
 
 ### 控制函数
 
-因为  $\overset{^}{\Delta T}_{iℎq}$  可能与未观测患者特征相关，作者使用控制函数方法。第一阶段为：
+因为  $\hat{\Delta T}_{iℎq}$  可能与未观测患者特征相关，作者使用控制函数方法。第一阶段为：
 
-$$\overset{^}{\Delta T}_{iℎq}=\theta_{1}X_{iℎq}+\theta_{2}y_{i}+\pi Z_{ℎq}+\nu_{iℎq}$$
+$$\hat{\Delta T}_{iℎq}=\theta_{1}X_{iℎq}+\theta_{2}y_{i}+\pi Z_{ℎq}+\nu_{iℎq}$$
 
 其中， $Z_{ℎq}=D_{ℎ}Post_{t}$  是政策工具变量。直觉上，估计依赖政策变化带来的收费差异变化，而不是患者未观测健康状态导致的费用差异。
 
 带控制函数后的 cutoff 为：
 
-$$c_{∗}^{i}(X_{iℎq},y_{i},\overset{^}{\Delta T}_{iℎq},\overset{^}{\nu}_{iℎq})=max{-\lambda^{-1}(\alpha y_{i}\overset{^}{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{1}\overset{^}{\nu}_{iℎq}),(\alpha y_{i}-\beta)\overset{^}{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{2}\overset{^}{\nu}_{iℎq}}$$
+$$c_{∗}^{i}(X_{iℎq},y_{i},\hat{\Delta T}_{iℎq},\hat{\nu}_{iℎq})=max{-\lambda^{-1}(\alpha y_{i}\hat{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{1}\hat{\nu}_{iℎq}),(\alpha y_{i}-\beta)\hat{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{2}\hat{\nu}_{iℎq}}$$
 
 模型用极大似然估计，并用 bootstrap 计算标准误。
 
