@@ -5,13 +5,9 @@ target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/38hYjpgRTmITwmfLVOfkFw"
 ---
-![](/article-assets/wx-21dc313c677f.png)
-
-  ▼◆■
+▼◆■
 
 编辑︱YAPO
-
-封图︱JEP官网
 
 ## 2010至2017年
 

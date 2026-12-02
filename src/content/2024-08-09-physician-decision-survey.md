@@ -5,8 +5,6 @@ target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/crLIRS-zJtd4yHalaXB5iw"
 ---
-封图丨DailyBing.com
-
 > 原文信息：**First Do No Harm? Doctor Decision Making and Patient Outcomes**. Janet Currie, W. Bentley MacLeod, and Kate Musen. _NBER Working Paper_. No. 32788 (August 2024)
 
 ## 主要内容

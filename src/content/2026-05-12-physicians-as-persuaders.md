@@ -5,8 +5,6 @@ target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/6dtPAcynLJzz8cZWaeHTSA"
 ---
-### 封面：Edwina Pickles, _The Sydney Morning Herald_, “Bondi Beach Terror Attack,” Sydney, Australia, 14 December 2025. 2026 World Press Photo Contest, Asia-Pacific and Oceania, Singles. Source: World Press Photo.
-
 ### 导语
 
 这篇文章研究的是一个非常典型、也非常敏感的医疗经济学问题：当医生比患者掌握更多信息，同时又能从某些治疗方案中获得更高收入时，治疗选择会如何被改变？

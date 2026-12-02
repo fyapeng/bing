@@ -23,8 +23,6 @@ source_url: "https://mp.weixin.qq.com/s/NonUcPaHM3ncjI3kgF5UWA"
 > https://www.youtube.com/watch?v=X3t9TB8XaHA （第一天）  
 > https://www.youtube.com/watch?v=KAdZ5\_UX88k&t=22333s （第二天）
 
-封面：Paula Hornickel, “Emma the Social Robot,” Albershausen, Germany. 2026 World Press Photo Contest, Europe, Singles. Source: World Press Photo.
-
 * * *
 
 # 第一天 —— 5 月 7 日，周四
