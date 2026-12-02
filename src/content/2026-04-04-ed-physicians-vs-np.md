@@ -4,10 +4,8 @@ date: "2026-04-04"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/Djwy24jdMJW4AQGnTQLKHw"
-summary: "利用急诊科随机排班数据，比较执业医生与高级执业护师（NP）在检查强度、住院率与患者结局上的生产率差异。"
 ---
-
-![](/article-assets/wx-b2860a1dd9c6.png)
+![](/article-assets/wx-b2860a1dd9c6.png "null")
 
 ### **The Productivity of Professions: Evidence from the Emergency Department**
 
@@ -22,13 +20,13 @@ Yiqun Chen (UIC / NBER)
 -   • **样本规模**：约110万次急诊就诊，覆盖44个急诊科，1,348名医生和156名执业护士（NP）
     
 
-![](/article-assets/wx-4ac981a7f95e.png)
+![](/article-assets/wx-4ac981a7f95e.png "null")
 
 **Abstract**: This paper studies the productivity of nurse practitioners (NPs) and physicians, two professions performing overlapping tasks but with starkly different backgrounds, training, and pay. Using quasi-experimental variation in patient assignment to NPs versus physicians in Veterans Health Administration emergency departments, we find that, on average, NPs use more resources and exhibit a higher 30-day preventable hospitalization rate than physicians. However, the NP-physician performance difference varies by case complexity and severity. Importantly, even larger productivity variation exists within each profession, leading to substantial overlap between the productivity distributions of the two professions; NPs outperform physicians in 38 percent of random pairs. (JEL I11, I18, J24, J44, M53)
 
-本文研究了执业护士（Nurse Practitioners, NPs）和医生这两类职业的生产率差异。二者承担着重叠的工作任务，但在教育背景、培训时长和薪酬方面存在显著差异。利用退伍军人健康管理局（VHA）急诊科中患者准随机分配给NP或医生的自然实验变异，我们发现：平均而言，NP使用更多的医疗资源，且30天可预防住院率高于医生。然而，NP与医生之间的绩效差距随病例的复杂性和严重程度而变化。更重要的是，每个职业**内部**的生产率变异甚至大于两个职业**之间**的生产率差异，导致两个职业的生产率分布存在大量重叠——在随机配对中，NP有38%的概率优于医生。
+本文研究了执业护士（Nurse Practitioners, NPs）和医生这两类职业的生产率差异。二者承担着重叠的工作任务，但在教育背景、培训时长和薪酬方面存在显著差异。利用退伍军人健康管理局（VHA）急诊科中患者准随机分配给NP或医生的自然实验变异，我们发现：平均而言，NP使用更多的医疗资源，且30天可预防住院率高于医生。然而，NP与医生之间的绩效差距随病例的复杂性和严重程度而变化。更重要的是，每个职业**内部**的生产率变异甚至大于两个职业**之间**的生产率差异，导致两个职业的生产率分布存在大量重叠——在随机配对中，NP有38\%的概率优于医生。
 
-![](/article-assets/wx-a2c8c3636bca.png)
+![](/article-assets/wx-a2c8c3636bca.png "null")
 
 ## 制度背景
 
@@ -36,11 +34,11 @@ Yiqun Chen (UIC / NBER)
 
 理解这篇文章需要首先理解美国医疗劳动力市场中NP与医生这两个职业群体的根本性差异。
 
-**选拔机制**：医学院的录取率仅为研究生护理项目的约十分之一（文中列举了哥伦比亚、杜克、约翰霍普金斯等大学的数据，医学院录取率3%-7%，护理研究生项目录取率25%-63%）。
+**选拔机制**：医学院的录取率仅为研究生护理项目的约十分之一（文中列举了哥伦比亚、杜克、约翰霍普金斯等大学的数据，医学院录取率3\%-7\%，护理研究生项目录取率25\%-63\%）。
 
 **培训时长**：医生需要完成4年本科、4年医学博士（MD）、3-7年住院医师培训，部分还需1-3年的专科培训（fellowship），总共约11-18年。NP则需要4年护理学士（BSN）加上1-2年护理硕士（MSN）或3-4年护理博士（DNP），且没有住院医师培训要求，总共约5-8年。
 
-**收入差异**：医生是美国收入分配顶部1%中最常见的职业（Gottlieb et al. 2020）；NP的收入大约只有医生的一半。
+**收入差异**：医生是美国收入分配顶部1\%中最常见的职业（Gottlieb et al. 2020）；NP的收入大约只有医生的一半。
 
 **供给趋势**：NP数量已达到医生数量的约三分之一，且增长迅速。约三分之一的NP在初级保健领域工作，其余分布在各种专科环境中，包括急诊。
 
@@ -56,10 +54,10 @@ Yiqun Chen (UIC / NBER)
     
 3.  3. **病例多样性**：急诊科接诊的病例在复杂性和严重程度上存在广泛的光谱变化，从轻症到危重症均有覆盖，为研究异质性提供了条件。
     
-4.  4. **代表性**：全国约13%的急诊就诊由NP接诊（2019年数据），约4%的NP从事急诊工作，接近急诊医学专科医生的比例（5%）。
+4.  4. **代表性**：全国约13\%的急诊就诊由NP接诊（2019年数据），约4\%的NP从事急诊工作，接近急诊医学专科医生的比例（5\%）。
     
 
-![](/article-assets/wx-a2a3d4e441e7.png)
+![](/article-assets/wx-a2a3d4e441e7.png "null")
 
 ## 主要发现
 
@@ -69,20 +67,20 @@ Yiqun Chen (UIC / NBER)
 
 **第一层：平均效应（NP vs. 医生）**
 
--   • NP平均使患者急诊停留时间增加**11%**（约18分钟），急诊费用增加**7%**（约$66/次）。
+-   • NP平均使患者急诊停留时间增加**11\%**（约18分钟），急诊费用增加**7\%**（约$66/次）。
     
--   • NP平均使30天可预防住院率升高**20%**（0.25个百分点，均值为1.23%）。
+-   • NP平均使30天可预防住院率升高**20\%**（0.25个百分点，均值为1.23\%）。
     
--   • 对30天死亡率的影响不显著（95%置信区间：-0.34至0.11个百分点）。
+-   • 对30天死亡率的影响不显著（95\%置信区间：-0.34至0.11个百分点）。
     
 -   • 对住院率的影响在总样本中不显著，但在高风险病例中显著。
     
 
 **第二层：异质性（按病例复杂度/严重度）**
 
--   • NP与医生的绩效差距**随病例复杂度和严重度递增**。对最不复杂的四分之一病例，NP-医生差距较小；对最复杂的病例或严重程度处于前5%的病例，差距显著扩大。
+-   • NP与医生的绩效差距**随病例复杂度和严重度递增**。对最不复杂的四分之一病例，NP-医生差距较小；对最复杂的病例或严重程度处于前5\%的病例，差距显著扩大。
     
--   • 例如：对严重程度≥95th百分位的病例，NP使急诊费用增加25%、住院率增加26个百分点。
+-   • 例如：对严重程度≥95th百分位的病例，NP使急诊费用增加25\%、住院率增加26个百分点。
     
 -   • 但有趣的是，NP在可预防住院率上的劣势在高复杂度/高严重度病例中反而缩小（甚至逆转），可能是因为NP在这些病例上投入了更多资源（更多住院、更长停留时间），弥补了技能差距。
     
@@ -93,7 +91,7 @@ Yiqun Chen (UIC / NBER)
     
 -   • NP和医生各自内部的25th至75th百分位生产率差异对应的年度医疗支出差异约为$900,000——大约是NP与医生之间平均年度支出差异的**三倍**。
     
--   • 随机配对一名NP和一名医生，NP生产率高于医生的概率为**38%**。
+-   • 随机配对一名NP和一名医生，NP生产率高于医生的概率为**38\%**。
     
 -   • 换言之，尽管两个职业在选拔和培训上存在天壤之别，但职业类别只是生产率的一个非常粗糙的指标。
     
@@ -109,13 +107,13 @@ Yiqun Chen (UIC / NBER)
 
 ### 机制分析
 
-**经验效应**：NP-医生的绩效差距在某些结果上随经验积累而缩小。条件特异性经验（即该提供者此前处理过多少同类病例）每增加一个标准差，停留时间的NP-医生差距缩小约5.8%。一般性经验也有类似效果。但30天可预防住院率的差距在经验维度上保持稳定，暗示经验可能无法完全消除绩效差距。
+**经验效应**：NP-医生的绩效差距在某些结果上随经验积累而缩小。条件特异性经验（即该提供者此前处理过多少同类病例）每增加一个标准差，停留时间的NP-医生差距缩小约5.8\%。一般性经验也有类似效果。但30天可预防住院率的差距在经验维度上保持稳定，暗示经验可能无法完全消除绩效差距。
 
 **临床决策差异**：
 
--   • **信息获取**：NP更倾向于获取外部信息——相比医生，NP更多地使用会诊（+2.6个百分点，+11%）、CT扫描（+1.2个百分点，+8.3%）和X光检查（+2.0个百分点，+6.9%）。
+-   • **信息获取**：NP更倾向于获取外部信息——相比医生，NP更多地使用会诊（+2.6个百分点，+11\%）、CT扫描（+1.2个百分点，+8.3\%）和X光检查（+2.0个百分点，+6.9\%）。
     
--   • **处方行为**：NP的处方行为符合"对较低技能的最优响应"（Chan, Gentzkow, and Yu 2022）。对于误开的代价更高的药物（阿片类），NP开处方概率降低20%；对于漏开的代价更高的药物（抗生素），NP开处方概率增加6.3%。然而，尽管NP开更多抗生素，后续感染复诊率仍然更高；尽管NP开更少阿片类药物，后续阿片使用障碍率相近。
+-   • **处方行为**：NP的处方行为符合"对较低技能的最优响应"（Chan, Gentzkow, and Yu 2022）。对于误开的代价更高的药物（阿片类），NP开处方概率降低20\%；对于漏开的代价更高的药物（抗生素），NP开处方概率增加6.3\%。然而，尽管NP开更多抗生素，后续感染复诊率仍然更高；尽管NP开更少阿片类药物，后续阿片使用障碍率相近。
     
 
 **患者分配的内生响应**：
@@ -127,7 +125,7 @@ Yiqun Chen (UIC / NBER)
 -   • 这种分配方向与最优技能-任务匹配（skill-task matching）一致。
     
 
-![](/article-assets/wx-37278e9b9fdb.png)
+![](/article-assets/wx-37278e9b9fdb.png "null")
 
 ## 实证策略
 
@@ -164,17 +162,17 @@ $$NP_{i}=\lambda Z_{i}+\mathbf{T}_{i}\zeta+\mathbf{X}_{\mathbf{i}}\gamma+\mathbf
 
 **（1）相关性（Relevance）**
 
-![](/article-assets/wx-aac1cf014e22.png)
+![](/article-assets/wx-aac1cf014e22.png "null")
 
   
 
-![](/article-assets/wx-c63331343441.png)
+![](/article-assets/wx-c63331343441.png "null")
 
   
 
-第一阶段非常强：每增加一名值班NP，患者被NP接诊的概率增加18.6%（F统计量=149.2，远超弱工具变量的临界值）。Panel A还展示了NP和医生之间的替代关系：每增加一名NP，值班医生数减少0.341人。
+第一阶段非常强：每增加一名值班NP，患者被NP接诊的概率增加18.6\%（F统计量=149.2，远超弱工具变量的临界值）。Panel A还展示了NP和医生之间的替代关系：每增加一名NP，值班医生数减少0.341人。
 
-NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班，47.2%有1名，11.3%有2名，3.4%有2名以上。
+NP值班数量的分布显示了充分的变异：38.1\%的ED-天没有NP值班，47.2\%有1名，11.3\%有2名，3.4\%有2名以上。
 
 **（2）条件独立性（Conditional Independence）**
 
@@ -184,7 +182,7 @@ NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班�
 
 证据一：患者特征的平衡性检验
 
-![](/article-assets/wx-0ab5474de8b0.png)
+![](/article-assets/wx-0ab5474de8b0.png "null")
 
   
 
@@ -192,15 +190,15 @@ NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班�
 
 证据二：IV估计对控制变量的稳定性
 
-![](/article-assets/wx-48a9ebd78350.png)
+![](/article-assets/wx-48a9ebd78350.png "null")
 
   
 
 作者将患者协变量分为8个子集，估计了所有 $2^{8}=256$ 种不同协变量组合下的OLS和IV估计。结果呈现出戏剧性的对比：
 
--   • **OLS估计**：对控制变量高度敏感。仅控制基线固定效应 $\mathbf{T}_{i}$ 时，OLS估计NP使费用降低30%；加入全部患者控制后，降幅缩小到10%。这证实了严重的选择性偏误。
+-   • **OLS估计**：对控制变量高度敏感。仅控制基线固定效应 $\mathbf{T}_{i}$ 时，OLS估计NP使费用降低30\%；加入全部患者控制后，降幅缩小到10\%。这证实了严重的选择性偏误。
     
--   • **IV估计**：无论控制哪些患者协变量组合，IV估计都极其稳定（停留时间始终在11%左右，费用始终在7%左右）。
+-   • **IV估计**：无论控制哪些患者协变量组合，IV估计都极其稳定（停留时间始终在11\%左右，费用始终在7\%左右）。
     
 
 这一稳定性遵循了Altonji, Elder, and Taber (2005)的逻辑：如果IV估计对可观测特征不敏感，那么对不可观测特征的选择偏误也应该很小。这是一个非常强有力的识别论证策略。
@@ -211,11 +209,11 @@ NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班�
 
 值班医生和NP特征的平衡性
 
-![](/article-assets/wx-f28e6699546b.png)
+![](/article-assets/wx-f28e6699546b.png "null")
 
   
 
-![](/article-assets/wx-e9a5b095748a.png)
+![](/article-assets/wx-e9a5b095748a.png "null")
 
   
 
@@ -247,7 +245,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 其中 $𝟏(Group_{i}=g)$ 是按复杂度或严重度分组的指示变量，用 $Z_{i}$ 与分组指示变量的交互项作为工具变量。
 
-![](/article-assets/wx-12b31cc2fce7.png)
+![](/article-assets/wx-12b31cc2fce7.png "null")
 
   
 
@@ -257,34 +255,34 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 在获得提供者层面的估计效应及其标准误后，文章应用了**Efron (2016)提出、Kline, Rose, and Walters (2022)改编的非参数经验贝叶斯反卷积（deconvolution）方法**，从含有估计噪声的提供者效应中提取出真实的生产率分布。这一方法的核心是：先估计提供者z分数（效应/标准误）的分布，再从z分数密度函数中恢复出提供者效应的分布。
 
-![](/article-assets/wx-4970f6c5058c.png)
+![](/article-assets/wx-4970f6c5058c.png "null")
 
   
 
-![](/article-assets/wx-eea16fb283d8.png)
+![](/article-assets/wx-eea16fb283d8.png "null")
 
   
 
-![](/article-assets/wx-bf3d2869a8ba.png)
+![](/article-assets/wx-bf3d2869a8ba.png "null")
 
 ## 反事实政策分析
 
 ### 替代情景
 
-假设将VHA急诊科25%的病例分配给NP（约为样本中NP接诊份额），而非全部由医生接诊：
+假设将VHA急诊科25\%的病例分配给NP（约为样本中NP接诊份额），而非全部由医生接诊：
 
 -   • 额外非工资医疗支出：每年 **$1.97亿**。
     
 -   • 考虑NP工资仅为医生一半的节省后（假设1名NP替代1名医生），净成本仍为每年 **$1.29亿**。
     
--   • 但如果将最不复杂的25%病例分配给NP，净成本大幅降至每年 **$2,900万**，仅为上述情景的约五分之一。
+-   • 但如果将最不复杂的25\%病例分配给NP，净成本大幅降至每年 **$2,900万**，仅为上述情景的约五分之一。
     
 
 ### 等待时间-资源使用权衡
 
 当医生供给不足时，雇用NP以增加提供者供给、减少等待时间可能仍然是必要的且有效率的。文章估计，因雇用NP而减少等待时间所增加的总支出中，约九成来自NP更高的医疗资源使用，仅一成来自NP的额外工资成本。
 
-![](/article-assets/wx-e40ad0d38be4.png)
+![](/article-assets/wx-e40ad0d38be4.png "null")
 
 ## 数据与关键变量
 
@@ -330,7 +328,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 -   • 后续感染复诊和阿片使用障碍
     
 
-![](/article-assets/wx-69b5f6a10d4a.png)
+![](/article-assets/wx-69b5f6a10d4a.png "null")
 
 ## 核心表格和图形指引
 
@@ -338,7 +336,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 展示总样本、NP接诊和医生接诊患者的特征对比。NP接诊的患者系统性地更健康。
 
-![](/article-assets/wx-9090949945c9.png)
+![](/article-assets/wx-9090949945c9.png "null")
 
   
 
@@ -346,7 +344,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 **本文核心结果表**。对比OLS（Panel A）、Reduced-form（Panel B）和IV（Panel C）估计。OLS和IV的符号完全相反，戏剧性地展示了选择偏误的严重性。
 
-![](/article-assets/wx-fd64447bb405.png)
+![](/article-assets/wx-fd64447bb405.png "null")
 
   
 
@@ -354,7 +352,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 展示NP-医生绩效差距如何随提供者条件特异性经验和一般性经验变化。
 
-![](/article-assets/wx-cc8604e83f13.png)
+![](/article-assets/wx-cc8604e83f13.png "null")
 
   
 
@@ -362,7 +360,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 展示NP在会诊、CT、X光、阿片类和抗生素处方上的差异。
 
-![](/article-assets/wx-95b7694cf111.png)
+![](/article-assets/wx-95b7694cf111.png "null")
 
   
 
@@ -370,7 +368,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 **本文最丰富的异质性结果表**。按Elixhauser合并症四分位、按诊断预测30天死亡率（<95th vs. ≥95th百分位）、按具体严重疾病（脓毒症、中风、心肌梗死、心衰）分组。
 
-![](/article-assets/wx-1339ddb52ccb.png)
+![](/article-assets/wx-1339ddb52ccb.png "null")
 
   
 
@@ -378,11 +376,11 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 实际结果和预测结果对工具变量的关系。实际结果随NP数量增加而恶化，预测结果（反映患者构成）保持平坦——完美的识别证据。
 
-![](/article-assets/wx-2d146f58cd9c.png)
+![](/article-assets/wx-2d146f58cd9c.png "null")
 
   
 
-![](/article-assets/wx-5f9ad664bf87.png)
+![](/article-assets/wx-5f9ad664bf87.png "null")
 
 ## 思考与启示
 
@@ -453,7 +451,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
     
 -   • NP主动寻求外部信息（会诊、检查）的行为表明，即使在独立执业的制度下，NP也会自主调用协助资源。
     
--   • 38%的随机NP优于随机医生的事实表明，一刀切地限制NP执业范围可能是浪费人力资源。
+-   • 38\%的随机NP优于随机医生的事实表明，一刀切地限制NP执业范围可能是浪费人力资源。
     
 
 **对Grossman模型和医疗经济学的启示**
@@ -473,7 +471,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 4.  4. **成本效益分析的完整性**：文章的反事实分析仅考虑了医疗支出和工资成本，未计入患者的健康损失或收益的货币化价值。一个完整的福利分析需要对可预防住院等结果赋予货币价值。
     
 
-![](/article-assets/wx-4aef82c82b5c.png)
+![](/article-assets/wx-4aef82c82b5c.png "null")
 
 ## 总结
 
