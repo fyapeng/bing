@@ -101,7 +101,7 @@ $$p_{si}={\begin{aligned}1, & if\xi_{i}\ge c_{i}, \\\\ 0, & otherwise.\end{align
 
 因此，医生面对一个服从约束：
 
-$$E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge 0$$
+$$E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge0$$
 
 这表示，收到手术推荐后，患者相信自己的期望手术净收益非负，才会服从手术建议。
 
@@ -109,7 +109,7 @@ $$E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge 0$$
 
 $$max_{c_{i}}[1-G(c_{i})]\cdot[E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}+F_{i}]$$
 
-$$s.t. E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge 0, E(\xi_{i} \mid \xi_{i}<c_{i})-\kappa_{i}\le 0$$
+$$s.t. E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge0, E(\xi_{i} \mid \xi_{i}<c_{i})-\kappa_{i}\le0$$
 
 由于医生在样本设定中总是从手术中获得更高经济收益，主要绑定的是手术推荐时的服从约束。医生可以向患者推荐更多手术，但不能推荐得太离谱，否则患者会怀疑并拒绝。
 

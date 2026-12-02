@@ -51,11 +51,11 @@ $$\begin{aligned}H_{0}(m_{ij}) & =Pr(A_{ij}(2-c^{0})^{\alpha}\le m_{ij}) \\\\ & 
 
 我们感兴趣的是此时 $m_{ij}$ 的概率密度分布，所以还是需要以 $A_{ij}$ 的角度来看，当 $m_{ij}<m^{∗}$ 时，对应有 $A_{ij}<m^{∗}/(2-c^{0})^{\alpha}$ ，当 $m_{ij}>m^{∗}$ 时，个体有两种策略选择，一种是按照 $m^{∗}$ 支出，另一种则是按照新的自付比例即 $m_{ij}=A_{ij}(2-c^{1})^{\alpha}$ ，基于效用最大化原则，对式子 $(1)$ 优化容易知道，当 $A_{ij}>m^{∗}/(2-c^{1})^{\alpha}$ 时，按照后一种方式决定医疗支出，当 $A_{ij}\in[m^{∗}/(2-c^{0})^{\alpha},m^{∗}/(2-c^{1})^{\alpha}]$ 时，按照前一种方式支出，从而可以得到 $m_{ij}$ 的累积分布函数：
 
-$$H(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=H_{0}(m_{ij}), & ifA_{ij}<m^{∗}/(2-c^{0})^{\alpha} \\\\ F(\frac{m^{∗}}{(2-c^{0})^{\alpha}})+m^{∗}∗\in t_{A_{ij}}^{\frac{m^{∗}}{(2-c^{0})^{\alpha}}}f(A_{ij})d(A_{ij}), & ifA_{ij}\in[\frac{m^{∗}}{(2-c^{0})^{\alpha}},\frac{m^{∗}}{(2-c^{1})^{\alpha}}] \\\\ F(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=H_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}), & ifA_{ij}>m^{∗}/(2-c^{1})^{\alpha}\end{aligned}$$
+$$H(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=H_{0}(m_{ij}), & ifA_{ij}<m^{∗}/(2-c^{0})^{\alpha} \\\\ F(\frac{m^{∗}}{(2-c^{0})^{\alpha}})+m^{∗}∗\int_{A_{ij}}^{\frac{m^{∗}}{(2-c^{0})^{\alpha}}}f(A_{ij})d(A_{ij}), & ifA_{ij}\in[\frac{m^{∗}}{(2-c^{0})^{\alpha}},\frac{m^{∗}}{(2-c^{1})^{\alpha}}] \\\\ F(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=H_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}), & ifA_{ij}>m^{∗}/(2-c^{1})^{\alpha}\end{aligned}$$
 
 令上式中的 $m^{∗}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}=m^{p}$ , $m_{ij}$ 的概率密度分布函数可以表示为：
 
-$$h(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F^{'}(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}=h_{0}(m_{ij}), & ifm_{ij}<m^{∗} \\\\ \in t_{m^{p}}^{m^{∗}}h_{0}(m)dm, & ifm_{ij}=m^{∗} \\\\ F^{'}(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=h_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}})∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}, & ifm_{ij}\ge m^{p}\end{aligned}$$
+$$h(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F^{'}(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}=h_{0}(m_{ij}), & ifm_{ij}<m^{∗} \\\\ \int_{m^{p}}^{m^{∗}}h_{0}(m)dm, & ifm_{ij}=m^{∗} \\\\ F^{'}(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=h_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}})∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}, & ifm_{ij}\ge m^{p}\end{aligned}$$
 
 这两个分布函数是我自己推的，原文中并没有这么给出，主要是我觉得原文其实推导过程也挺模糊的，概率密度函数中其实写的不太规范，因为某个点的概率其实是0，这么写也是为了突出一个断点处的聚束(bunching)，通过前文的一些分析，其实也能知道对 $h_{0}(m_{ij})$ 分布中处于 $(m^{∗},m^{p})$ 的个体来说，由于其 $A_{ij}$ 处在一个特殊的区间，那他们都会将自己的费用支出调整至 $m^{∗}$ ，因此得到一个医疗费用支出的分布图如下（其中 $m^{∗}+\Delta m=m^{p}$ ）：
 
@@ -79,7 +79,7 @@ $$\begin{aligned}\end{aligned}$$
 
 那么多余的群聚量 $\hat{B^{0}}=\sum_{R}^{d=-R}\gamma_{0}^{d}$ ，但是式子 $(6)$ 与式子 $(5)$ 中反事实分布与真实分布的累积分布并不相等，这会导致高估群聚量，因此采用Chetty et al. (2011)的方法，利用下述约束方程进行修正：
 
-$$\begin{aligned}C_{n}(1+I[n>R]\frac{\hat{B}}{\sum_{\in fty}^{n=R+1}C_{n}}) & =\sum_{p=0}^{q}\beta_{0}^{p}∗m_{p}^{n}+\sum_{d=-R}^{R}\gamma_{0}^{d}∗I[m_{n}=d] \\\\ & +\sum_{k\in K}\alpha_{0}^{k}∗I[\frac{m_{n}}{k}\in N]+\epsilon_{0}^{n}\end{aligned}$$
+$$\begin{aligned}C_{n}(1+I[n>R]\frac{\hat{B}}{\sum_{\infty}^{n=R+1}C_{n}}) & =\sum_{p=0}^{q}\beta_{0}^{p}∗m_{p}^{n}+\sum_{d=-R}^{R}\gamma_{0}^{d}∗I[m_{n}=d] \\\\ & +\sum_{k\in K}\alpha_{0}^{k}∗I[\frac{m_{n}}{k}\in N]+\epsilon_{0}^{n}\end{aligned}$$
 
 从而得到估计：
 
@@ -117,7 +117,7 @@ $$\begin{aligned}\end{aligned}$$
 
 $$\begin{aligned}\end{aligned}$$
 
-$$\begin{aligned}\frac{W(\alpha,\delta,F(A_{ij}),c^{0},c^{1},m^{∗},N)}{N} & =U-G \\\\ = & \in t(m_{ij}-\frac{A_{ij}}{1+\frac{1}{\alpha}}(\frac{m_{ij}}{A_{ij}})^{1+\frac{1}{\alpha}})dF(A_{ij})\end{aligned}$$
+$$\begin{aligned}\frac{W(\alpha,\delta,F(A_{ij}),c^{0},c^{1},m^{∗},N)}{N} & =U-G \\\\ = & \int(m_{ij}-\frac{A_{ij}}{1+\frac{1}{\alpha}}(\frac{m_{ij}}{A_{ij}})^{1+\frac{1}{\alpha}})dF(A_{ij})\end{aligned}$$
 
 表6是一些反事实政策模拟的结果，超过限额个人自付比例依旧设定为1，主要是为了不额外增加政府支出；通过调整 $c^{0}$ 和 $m^{∗}$ ，比较政府净福利水平来寻找最优医保报销政策。2014年当年的医保政策在可选范围内已经是福利的最佳选择。![](/article-assets/wx-80d07d85636a.png)
 

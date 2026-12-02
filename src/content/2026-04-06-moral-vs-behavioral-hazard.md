@@ -148,7 +148,7 @@ $$\varepsilon_{FB}(s,\theta)=\hat{b}(s,\gamma,\theta)-b(s,\gamma)$$
 
 文章推导出共付额边际变化的福利影响公式：
 
-$$\tilde{W}^{'}(p)=M^{'}(p)(c-p+\varepsilon_{avg}(p))_{}_{}-I(p)\cdot M(p)_{}_{}$$
+$$\tilde{W}^{'}(p)=M^{'}(p)(c-p+\varepsilon_{avg}(p))_{}-I(p)\cdot M(p)_{}$$
 
 其中：
 
