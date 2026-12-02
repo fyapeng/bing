@@ -35,29 +35,29 @@ This paper utilizes administrative data to analyze expenditure responses to the 
 
 $$\begin{aligned}\end{aligned}$$
 
-式子 $(1)$ 等号右侧第一项与就诊费用有关，具体形式是参考Einav et al.(2017)中的模型， $m_{ij}$ 表示个体 $i$ 第 $j$ 次就诊的总费用（剔除GDP）， $E$ 表示GDP， $I_{ij}$ 为指示函数，扣除GDP时取值为1，第二项表示个体的剩余收入（ $y_{i}\equivY_{i}-\sum_{j}c_{ij}m_{ij}-T$ ,扣除个人医疗支出和新农合保费支出）， $c_{ij}$ 表示个人自付比例，取值为 $\[0,1\]$ ， $\alpha$ 是我们感兴趣的参数，表示医疗支出对医疗保险的弹性， $A_{ij}$ 是一个自定义的参数。
+式子 $(1)$ 等号右侧第一项与就诊费用有关，具体形式是参考Einav et al.(2017)中的模型， $m_{ij}$ 表示个体 $i$ 第 $j$ 次就诊的总费用（剔除GDP）， $E$ 表示GDP， $I_{ij}$ 为指示函数，扣除GDP时取值为1，第二项表示个体的剩余收入（ $y_{i}\equiv Y_{i}-\sum_{j}c_{ij}m_{ij}-T$ ,扣除个人医疗支出和新农合保费支出）， $c_{ij}$ 表示个人自付比例，取值为 $[0,1]$ ， $\alpha$ 是我们感兴趣的参数，表示医疗支出对医疗保险的弹性， $A_{ij}$ 是一个自定义的参数。
 
 对式子 $(1)$ 优化可以确定个体 $i$ 每次就诊医疗费用的最优选择为：
 
 $$\begin{aligned}\end{aligned}$$
 
-当 $c_{ij}=1$ 时，医疗支出 $m_{ij}=A_{ij}$ ，因此 $A_{ij}$ 表示个体 $i$ 在第 $j$ 次就诊时无医疗保险的总支出，也就是他医疗就诊的可接受的最高支付意愿。假设 $A_{ij}$ 的概率密度函数为 $f(\cdot)$ ，累计密度函数为 $F(\cdot)$ ，对式子 $(2)$ 两端取对数，就有 $\alpha=\Deltaln(m_{ij})/\Delta(2-c_{ij})$ ，因此 $\alpha$ 表示每次就诊支出相对于 $(2-c)$ 的常数弹性。
+当 $c_{ij}=1$ 时，医疗支出 $m_{ij}=A_{ij}$ ，因此 $A_{ij}$ 表示个体 $i$ 在第 $j$ 次就诊时无医疗保险的总支出，也就是他医疗就诊的可接受的最高支付意愿。假设 $A_{ij}$ 的概率密度函数为 $f(\cdot)$ ，累计密度函数为 $F(\cdot)$ ，对式子 $(2)$ 两端取对数，就有 $\alpha=\Delta ln(m_{ij})/\Delta(2-c_{ij})$ ，因此 $\alpha$ 表示每次就诊支出相对于 $(2-c)$ 的常数弹性。
 
 下面首先考虑一个线性的单一比例的医保报销制度，令 $c_{ij}=c^{0}$ ，并且 $H_{0}(m_{ij})$ 和 $h_{0}(m_{ij})$ 分别是 $m_{ij}$ 的概率密度函数和累积分布函数，根据式子 $(2)$ ，患者每次最优医疗支出为 $m_{ij}=A_{ij}(2-c^{0})^{\alpha}$ ，可以得到：
 
-$$\begin{aligned}H_{0}(m_{ij}) & =Pr(A_{ij}(2-c^{0})^{\alpha}\lem_{ij}) \\\\ & =Pr(A_{ij}\le\frac{m_{ij}}{(2-c^{0})^{\alpha}}) \\\\ & =F(\frac{m_{ij}}{(2-c^{0})^{\alpha}}) \\\\ & h_{0}(m_{ij})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}\end{aligned}$$
+$$\begin{aligned}H_{0}(m_{ij}) & =Pr(A_{ij}(2-c^{0})^{\alpha}\le m_{ij}) \\\\ & =Pr(A_{ij}\le\frac{m_{ij}}{(2-c^{0})^{\alpha}}) \\\\ & =F(\frac{m_{ij}}{(2-c^{0})^{\alpha}}) \\\\ & h_{0}(m_{ij})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}\end{aligned}$$
 
 接下来，考虑一个带有报销限额的医保报销制度，当总费用 $m_{ij}$ 超过政策拐点 $m^{⋆}$ 时，患者将面临更高的个人自付比例 $c^{1}$ ，根据式子 $(2)$ ，每次最优医疗支出为 $m_{ij}=A_{ij}(2-c^{1})^{\alpha}$ ，并令 $H(m_{ij})$ 和 $h(m_{ij})$ 分别是 $m_{ij}$ 的概率密度函数和累积分布函数。
 
-我们感兴趣的是此时 $m_{ij}$ 的概率密度分布，所以还是需要以 $A_{ij}$ 的角度来看，当 $m_{ij}时，对应有$A\_{ij}，当 $m_{ij}>m^{∗}$ 时，个体有两种策略选择，一种是按照 $m^{∗}$ 支出，另一种则是按照新的自付比例即 $m_{ij}=A_{ij}(2-c^{1})^{\alpha}$ ，基于效用最大化原则，对式子 $(1)$ 优化容易知道，当 $A_{ij}>m^{∗}/(2-c^{1})^{\alpha}$ 时，按照后一种方式决定医疗支出，当 $A_{ij}\in\[m^{∗}/(2-c^{0})^{\alpha},m^{∗}/(2-c^{1})^{\alpha}\]$ 时，按照前一种方式支出，从而可以得到 $m_{ij}$ 的累积分布函数：
+我们感兴趣的是此时 $m_{ij}$ 的概率密度分布，所以还是需要以 $A_{ij}$ 的角度来看，当 $m_{ij}<m^{∗}$ 时，对应有 $A_{ij}<m^{∗}/(2-c^{0})^{\alpha}$ ，当 $m_{ij}>m^{∗}$ 时，个体有两种策略选择，一种是按照 $m^{∗}$ 支出，另一种则是按照新的自付比例即 $m_{ij}=A_{ij}(2-c^{1})^{\alpha}$ ，基于效用最大化原则，对式子 $(1)$ 优化容易知道，当 $A_{ij}>m^{∗}/(2-c^{1})^{\alpha}$ 时，按照后一种方式决定医疗支出，当 $A_{ij}\in[m^{∗}/(2-c^{0})^{\alpha},m^{∗}/(2-c^{1})^{\alpha}]$ 时，按照前一种方式支出，从而可以得到 $m_{ij}$ 的累积分布函数：
 
-$$H(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=H_{0}(m_{ij}), & ifA_{ij}m^{∗}/(2-c^{1})^{\alpha}\end{aligned}$$
+$$H(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=H_{0}(m_{ij}), & ifA_{ij}<m^{∗}/(2-c^{0})^{\alpha} \\\\ F(\frac{m^{∗}}{(2-c^{0})^{\alpha}})+m^{∗}∗\in t_{A_{ij}}^{\frac{m^{∗}}{(2-c^{0})^{\alpha}}}f(A_{ij})d(A_{ij}), & ifA_{ij}\in[\frac{m^{∗}}{(2-c^{0})^{\alpha}},\frac{m^{∗}}{(2-c^{1})^{\alpha}}] \\\\ F(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=H_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}), & ifA_{ij}>m^{∗}/(2-c^{1})^{\alpha}\end{aligned}$$
 
 令上式中的 $m^{∗}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}=m^{p}$ , $m_{ij}$ 的概率密度分布函数可以表示为：
 
-$$h(m\_{ij})=⎧⎩⎨⎪⎪\\begin{aligned}F^{'}(\\frac{m\_{ij}}{(2-c^{0})^{\\alpha}})=\\frac{f(\\frac{m\_{ij}}{(2-c^{0})^{\\alpha}})}{(2-c^{0})^{\\alpha}}=h\_{0}(m\_{ij}), & ifm\_{ij}
+$$h(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F^{'}(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}=h_{0}(m_{ij}), & ifm_{ij}<m^{∗} \\\\ \in t_{m^{p}}^{m^{∗}}h_{0}(m)dm, & ifm_{ij}=m^{∗} \\\\ F^{'}(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=h_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}})∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}, & ifm_{ij}\ge m^{p}\end{aligned}$$
 
-这两个分布函数是我自己推的，原文中并没有这么给出，主要是我觉得原文其实推导过程也挺模糊的，概率密度函数中其实写的不太规范，因为某个点的概率其实是0，这么写也是为了突出一个断点处的聚束(bunching)，通过前文的一些分析，其实也能知道对 $h_{0}(m_{ij})$ 分布中处于 $(m^{∗},m^{p})$ 的个体来说，由于其 $A_{ij}$ 处在一个特殊的区间，那他们都会将自己的费用支出调整至 $m^{∗}$ ，因此得到一个医疗费用支出的分布图如下（其中 $m^{∗}+\Deltam=m^{p}$ ）：
+这两个分布函数是我自己推的，原文中并没有这么给出，主要是我觉得原文其实推导过程也挺模糊的，概率密度函数中其实写的不太规范，因为某个点的概率其实是0，这么写也是为了突出一个断点处的聚束(bunching)，通过前文的一些分析，其实也能知道对 $h_{0}(m_{ij})$ 分布中处于 $(m^{∗},m^{p})$ 的个体来说，由于其 $A_{ij}$ 处在一个特殊的区间，那他们都会将自己的费用支出调整至 $m^{∗}$ ，因此得到一个医疗费用支出的分布图如下（其中 $m^{∗}+\Delta m=m^{p}$ ）：
 
 ![](/article-assets/wx-d8132aebdfbd.png)通过概率密度函数可以推出来在断点 $m^{∗}$ 处的群聚量为：
 
@@ -79,7 +79,7 @@ $$\begin{aligned}\end{aligned}$$
 
 那么多余的群聚量 $\hat{B^{0}}=\sum_{R}^{d=-R}\gamma_{0}^{d}$ ，但是式子 $(6)$ 与式子 $(5)$ 中反事实分布与真实分布的累积分布并不相等，这会导致高估群聚量，因此采用Chetty et al. (2011)的方法，利用下述约束方程进行修正：
 
-$$\begin{aligned}C_{n}(1+I\[n>R\]\frac{\hat{B}}{\sum_{\infty}^{n=R+1}C_{n}}) & =\sum_{p=0}^{q}\beta_{0}^{p}∗m_{p}^{n}+\sum_{d=-R}^{R}\gamma_{0}^{d}∗I\[m_{n}=d\] \\\\ & +\sum_{k\inK}\alpha_{0}^{k}∗I\[\frac{m_{n}}{k}\inN\]+\epsilon_{0}^{n}\end{aligned}$$
+$$\begin{aligned}C_{n}(1+I[n>R]\frac{\hat{B}}{\sum_{\in fty}^{n=R+1}C_{n}}) & =\sum_{p=0}^{q}\beta_{0}^{p}∗m_{p}^{n}+\sum_{d=-R}^{R}\gamma_{0}^{d}∗I[m_{n}=d] \\\\ & +\sum_{k\in K}\alpha_{0}^{k}∗I[\frac{m_{n}}{k}\in N]+\epsilon_{0}^{n}\end{aligned}$$
 
 从而得到估计：
 
@@ -117,7 +117,7 @@ $$\begin{aligned}\end{aligned}$$
 
 $$\begin{aligned}\end{aligned}$$
 
-$$\begin{aligned}\frac{W(\alpha,\delta,F(A_{ij}),c^{0},c^{1},m^{∗},N)}{N} & =U-G \\\\ = & \int(m_{ij}-\frac{A_{ij}}{1+\frac{1}{\alpha}}(\frac{m_{ij}}{A_{ij}})^{1+\frac{1}{\alpha}})dF(A_{ij})\end{aligned}$$
+$$\begin{aligned}\frac{W(\alpha,\delta,F(A_{ij}),c^{0},c^{1},m^{∗},N)}{N} & =U-G \\\\ = & \in t(m_{ij}-\frac{A_{ij}}{1+\frac{1}{\alpha}}(\frac{m_{ij}}{A_{ij}})^{1+\frac{1}{\alpha}})dF(A_{ij})\end{aligned}$$
 
 表6是一些反事实政策模拟的结果，超过限额个人自付比例依旧设定为1，主要是为了不额外增加政府支出；通过调整 $c^{0}$ 和 $m^{∗}$ ，比较政府净福利水平来寻找最优医保报销政策。2014年当年的医保政策在可选范围内已经是福利的最佳选择。![](/article-assets/wx-80d07d85636a.png)
 

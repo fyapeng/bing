@@ -139,9 +139,9 @@ Yiqun Chen (UIC / NBER)
 
 **计量模型**：标准的两阶段最小二乘（2SLS）：
 
-$$y_{i}=\delta \cdotNP_{i}+\mathbf{T}_{i}\eta +\mathbf{X}_{\mathbf{i}}\beta +\varepsilon _{\mathbf{i}} (𝟏)$$
+$$y_{i}=\delta\cdot NP_{i}+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (𝟏)$$
 
-$$NP_{i}=\lambda Z_{i}+\mathbf{T}_{i}\zeta +\mathbf{X}_{\mathbf{i}}\gamma +\mathbf{v}_{\mathbf{i}} (𝟐)$$
+$$NP_{i}=\lambda Z_{i}+\mathbf{T}_{i}\zeta+\mathbf{X}_{\mathbf{i}}\gamma+\mathbf{v}_{\mathbf{i}} (𝟐)$$
 
 其中：
 
@@ -240,8 +240,8 @@ NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班�
 
 为了研究NP效应的异质性，文章使用了Imbens and Rubin (1997)的方法估计complier在NP和医生下的潜在结果。具体模型为：
 
-$$y_{i}\cdotNP_{i}=\sum_{G}^{g=1}𝟏(Group_{i}=g)\[\delta _{g}NP_{i}+\lambda _{g}\]$$  
-$$+\mathbf{T}_{i}\eta +\mathbf{X}_{\mathbf{i}}\beta +\varepsilon _{\mathbf{i}} (𝟒)$$
+$$y_{i}\cdot NP_{i}=\sum_{G}^{g=1}𝟏(Group_{i}=g)[\delta_{g}NP_{i}+\lambda_{g}]$$  
+$$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (𝟒)$$
 
 其中 $𝟏(Group_{i}=g)$ 是按复杂度或严重度分组的指示变量，用 $Z_{i}$ 与分组指示变量的交互项作为工具变量。
 
