@@ -4,7 +4,9 @@ date: "2024-08-09"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/crLIRS-zJtd4yHalaXB5iw"
+summary: "梳理关于医生临床决策差异与诱导需求识别的经典及前沿实证文献脉络。"
 ---
+
 封图丨DailyBing.com
 
 > 原文信息：**First Do No Harm? Doctor Decision Making and Patient Outcomes**. Janet Currie, W. Bentley MacLeod, and Kate Musen. _NBER Working Paper_. No. 32788 (August 2024)

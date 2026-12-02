@@ -4,8 +4,10 @@ date: "2026-01-27"
 target: "reading-notes"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/NCsNppQgc9IouwHCLzW4Qw"
+summary: "为什么高明与平庸的医生差距在于临床认知习惯？读懂误诊心理与医患沟通，理解医学的不确定性。"
 ---
-![](/article-assets/wx-a1f547f3e92c.png "null")
+
+![](/article-assets/wx-a1f547f3e92c.png)
 
   
 
@@ -17,7 +19,7 @@ source_url: "https://mp.weixin.qq.com/s/NCsNppQgc9IouwHCLzW4Qw"
 
 这本书讲了很多具体的案例，涉及各种性格的医生、各种不幸的患者、各种类型的疾病，看完会觉得健康是如此珍贵。另外对我的一点启发是，如果不了解这些疾病诊断流程，仅凭臆想来揣测医生行为动机，有时候是错误的，也是对医护人员工作的不尊重。比如把一切归因于SID，可能多余的不一定是浪费，不足的也不一定是推诿，用确定性的指南或者规范肯定是不能解决疾病诊断和患者的不确定性的。所以如果是做健康经济学研究的话，可能还需要了解一些疾病的具体临床诊断方式与治疗方式。前几天还简单看《内科学精要》里具体疾病的诊断和治疗，了解必要的检查诊断方式才能知道哪些是不必要的浪费，也对期刊上为什么使用某种特定疾病有了一些模糊的概念。随着医疗数据的广泛使用，可能以后数据发展趋势不是“越大越好”，而是越来越细致，细致到具体的诊疗过程、具体的给药治疗医嘱等等。
 
-![](/article-assets/wx-00428981d883.png "null")
+![](/article-assets/wx-00428981d883.png)
 
   
 
@@ -25,7 +27,7 @@ source_url: "https://mp.weixin.qq.com/s/NCsNppQgc9IouwHCLzW4Qw"
 
   
 
-![](/article-assets/wx-2f95f9ce06f2.png "null")
+![](/article-assets/wx-2f95f9ce06f2.png)
 
 **男：** 欢迎收听！
 

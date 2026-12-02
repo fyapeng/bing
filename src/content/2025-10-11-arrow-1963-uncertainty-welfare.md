@@ -4,8 +4,10 @@ date: "2025-10-11"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/hrb0eoLQDvM-CdNh9NR0wg"
+summary: "重读 Kenneth Arrow (1963) 奠基论文：疾病不确定性与信息不对称如何使医疗市场注定偏离竞争均衡。"
 ---
-![](/article-assets/wx-eea8c81b7ac8.png "null")
+
+![](/article-assets/wx-eea8c81b7ac8.png)
 
 在_Kenneth J. Arrow_这篇论文发表之前，经济学界对医疗服务的分析，很大程度上是套用研究普通商品的框架。然而，这种分析方式常常无法解释医疗行业中诸多与传统市场规律看似不符的现象。为什么医生通常会遵守职业伦理，而非单纯追求利润最大化？为什么非营利性医院占据主导地位？为什么政府和保险在医疗支付中扮演着如此核心的角色？对这些问题，传统的经济学理论难以给出统一的解释。  
   
@@ -19,9 +21,9 @@ Arrow的核心贡献在于，他明确指出了医疗市场与一般商品市场
   
 正如经济学家_Victor Fuchs_所评价的，Arrow的这篇论文“是理解医疗经济学的基础”。而_Kenneth E. Boulding_则称赞这篇文章“极大地扩展了经济学的范围”。时至今日，这篇文章依然是卫生经济学研究的基石，也是我们理解医疗体系运作逻辑，以及分析医保政策、医疗改革等复杂议题时，无法绕过的经典之作。
 
-![](/article-assets/wx-97eec78199d1.png "null")
+![](/article-assets/wx-97eec78199d1.png)
 
-![](/article-assets/wx-3cad40a2e224.png "null")
+![](/article-assets/wx-3cad40a2e224.png)
 
 ## I. 引言：范围与方法
 

@@ -3,6 +3,7 @@ title: "AI 的最优医疗责任（Chan, 2026）"
 date: "2026-06-16"
 target: "healthecon"
 themes: ["病痛"]
+summary: "分析医疗 AI 进入临床决策后，侵权责任如何在医生、医院与算法开发者之间配置以平衡激励与患者安全。"
 ---
 
 ## 基本信息
@@ -87,9 +88,7 @@ The paper studies medical liability when AI acts as a doctor rather than a passi
 
 医疗记录不仅是临床信息，也是法律信息分区。作者用随机变量 $Z$ 表示医疗记录，用 $Y$ 表示是否发生伤害。法律可用信息是由记录生成的 sigma-field：
 
-$$
-G = \sigma(Z, Y)
-$$
+$$G = \sigma(Z, Y)$$
 
 如果记录更细，法律可以区分更多事件；如果记录更粗，许多原因会被压缩到同一个法律状态中。比如，一个败血症漏诊案中，不同记录层级对应不同制度：
 
@@ -105,21 +104,15 @@ $$
 
 责任规则是一个写在记录上的转移支付：
 
-$$
-w(Z,Y) \in [0,L]
-$$
+$$w(Z,Y) \in [0,L]$$
 
 其中 $L$ 是医疗损失。它由 AI 侧支付给患者。常见损害赔偿只在伤害后发生，所以很多地方使用：
 
-$$
-w(Z,Y) = Y \tilde{w}(Z)
-$$
+$$w(Z,Y) = Y \tilde{w}(Z)$$
 
 预期责任为：
 
-$$
-T(e,a) = E[w(Z,Y) \mid e,a]
-$$
+$$T(e,a) = E[w(Z,Y) \mid e,a]$$
 
 ### 双边道德风险
 
@@ -142,9 +135,7 @@ AI 医疗责任有两个隐藏行动主体：
 
 伤害 $Y \in \{0,1\}$，医疗损失 $L>0$。伤害概率为：
 
-$$
-p(e,a)=p_0+p_A(e)+p_P(a)
-$$
+$$p(e,a)=p_0+p_A(e)+p_P(a)$$
 
 其中：
 
@@ -156,19 +147,13 @@ $$
 
 社会规划者最小化：
 
-$$
-\min_{e,a} C(e)+G(a)+L\{p_0+p_A(e)+p_P(a)\}
-$$
+$$\min_{e,a} C(e)+G(a)+L\{p_0+p_A(e)+p_P(a)\}$$
 
 内部第一优满足：
 
-$$
-C'(e^*)+L p_A'(e^*)=0
-$$
+$$C'(e^*)+L p_A'(e^*)=0$$
 
-$$
-G'(a^*)+L p_P'(a^*)=0
-$$
+$$G'(a^*)+L p_P'(a^*)=0$$
 
 直觉是：AI 努力做到边际成本等于其降低 AI 风险的边际收益；患者努力做到边际成本等于其降低患者风险的边际收益。
 
@@ -176,25 +161,17 @@ $$
 
 AI 的私人目标是：
 
-$$
-C(e)+T(e,a)
-$$
+$$C(e)+T(e,a)$$
 
 患者的私人目标是：
 
-$$
-G(a)+L p(e,a)-T(e,a)
-$$
+$$G(a)+L p(e,a)-T(e,a)$$
 
 要让 $(e^*,a^*)$ 成为私人均衡，责任规则必须满足：
 
-$$
-T_e(e^*,a^*)=L p_A'(e^*)
-$$
+$$T_e(e^*,a^*)=L p_A'(e^*)$$
 
-$$
-T_a(e^*,a^*)=0
-$$
+$$T_a(e^*,a^*)=0$$
 
 第一条要求责任让 AI 内部化其控制的边际伤害。第二条要求责任不能在患者努力边际上形成保险。完整结果责任通常违反第二条；无责任通常违反第一条。
 
@@ -210,23 +187,17 @@ $$
 
 在可分离原因基准中，假设每个伤害有潜在原因：
 
-$$
-C \in \{A,P,N\}
-$$
+$$C \in \{A,P,N\}$$
 
 其中 $A$ 是 AI 可控制过错，$P$ 是患者可控制过错，$N$ 是自然疾病进展。
 
 如果存在法律可用统计量 $q_A(Z,Y)$，使得：
 
-$$
-E[q_A(Z,Y)Y \mid e,a] = P(C=A,Y=1 \mid e,a)
-$$
+$$E[q_A(Z,Y)Y \mid e,a] = P(C=A,Y=1 \mid e,a)$$
 
 那么责任规则：
 
-$$
-w^*(Z,Y)=L q_A(Z,Y)Y
-$$
+$$w^*(Z,Y)=L q_A(Z,Y)Y$$
 
 可以实现第一优。
 
@@ -243,25 +214,17 @@ $$
 
 作者用记录分布的 score 表示某个行动对记录分布的边际影响：
 
-$$
-s_j(D)=\frac{\partial}{\partial x_j}\log f(D\mid x), \quad D=(Z,Y),\quad x=(e,a)
-$$
+$$s_j(D)=\frac{\partial}{\partial x_j}\log f(D\mid x), \quad D=(Z,Y),\quad x=(e,a)$$
 
 任何平方可积责任规则满足 score identity：
 
-$$
-\frac{\partial}{\partial x_j}E[w(D)] = E[w(D)s_j(D)]
-$$
+$$\frac{\partial}{\partial x_j}E[w(D)] = E[w(D)s_j(D)]$$
 
 因此联合因果下，局部实施第一优要求：
 
-$$
-E[w(D)s_e(D)] = Lp_e(e^*,a^*)
-$$
+$$E[w(D)s_e(D)] = Lp_e(e^*,a^*)$$
 
-$$
-E[w(D)s_a(D)] = 0
-$$
+$$E[w(D)s_a(D)] = 0$$
 
 这说明真正的法律对象不是“伤害到底属于哪个原因盒子”，而是赔付如何与 AI 边际责任分数协变，同时不激励患者降低努力。
 
@@ -276,35 +239,25 @@ $$
 
 定义可行责任集合：
 
-$$
-W_{G,L}=\{w:0\leq w(D)\leq L,\ w \text{ is } G\text{-measurable}\}
-$$
+$$W_{G,L}=\{w:0\leq w(D)\leq L,\ w \text{ is } G\text{-measurable}\}$$
 
 由该责任集合生成的激励矩集合为：
 
-$$
-M(G,L)=\{(E[ws_e],E[ws_a]):w\in W_{G,L}\}\subset \mathbb{R}^2
-$$
+$$M(G,L)=\{(E[ws_e],E[ws_a]):w\in W_{G,L}\}\subset \mathbb{R}^2$$
 
 第一优目标：
 
-$$
-\tau=(Lp_e(e^*,a^*),0)
-$$
+$$\tau=(Lp_e(e^*,a^*),0)$$
 
 只有当：
 
-$$
-\tau\in M(G,L)
-$$
+$$\tau\in M(G,L)$$
 
 时才可由有界非负法律转移实现。
 
 如果法律记录太粗，AI 分数和患者分数在记录条件下共线：
 
-$$
-E[s_a\mid G]=\rho E[s_e\mid G], \quad \rho\neq 0
-$$
+$$E[s_a\mid G]=\rho E[s_e\mid G], \quad \rho\neq 0$$
 
 则任何赔付都会同时产生 AI 激励和患者保险扭曲，无法实现“AI 有激励、患者边际不被保险”的目标。
 
@@ -322,9 +275,7 @@ $$
 
 作者用 $R'(\lambda)$ 表示责任强度的边际社会价值：
 
-$$
-R'(\lambda)=\text{InsuranceValue}(\lambda)+E[x_i'(\lambda)S_i(\lambda)]+E[x_i(\lambda)S_{i\lambda}(\lambda)]
-$$
+$$R'(\lambda)=\text{InsuranceValue}(\lambda)+E[x_i'(\lambda)S_i(\lambda)]+E[x_i(\lambda)S_{i\lambda}(\lambda)]$$
 
 这一区分很重要：离散选择实验测得的“患者愿意为责任背书付多少钱”，只是私人需求或信任偏好，不自动等于社会福利增量。还必须知道边际采用者的社会剩余、赔付融资成本和风险承担价值。
 
@@ -344,9 +295,7 @@ $$
 
 给定法律可用记录 $G$，作者定义一个原始法律分数：
 
-$$
-S_0^*(D)=\omega(D)-c(D)+\psi^{*\prime}s(D)
-$$
+$$S_0^*(D)=\omega(D)-c(D)+\psi^{*\prime}s(D)$$
 
 其中：
 
@@ -357,16 +306,12 @@ $$
 
 法律实际可用的是该分数在法律信息上的条件期望：
 
-$$
-\bar{S}_G(D)=E[S_0(D)\mid G,Y=1]
-$$
+$$\bar{S}_G(D)=E[S_0(D)\mid G,Y=1]$$
 
 在可分离潜在原因基准中，这个分数可以写成 AI 过错、患者过错、自然病程概率的加权组合：
 
-$$
-\bar{S}_G(D)
-=E[\mu_A P(C=A\mid D)-\mu_P P(C=P\mid D)-\mu_N P(C=N\mid D)-c(D)\mid G,Y=1]
-$$
+$$\bar{S}_G(D)
+=E[\mu_A P(C=A\mid D)-\mu_P P(C=P\mid D)-\mu_N P(C=N\mid D)-c(D)\mid G,Y=1]$$
 
 但作者提醒：这只是可分离情况下的表示，不是普遍理论。一般情况下应看边际责任分数。
 
@@ -374,21 +319,15 @@ $$
 
 给定法律分数 $\bar{S}_G(D)$ 和索赔/保险成本函数 $\Gamma(w)$，伤害状态下的赔付解决：
 
-$$
-\tilde{w}^*(D)\in\arg\max_{x\in[0,L]}\bar{S}_G(D)x-\Gamma(x)
-$$
+$$\tilde{w}^*(D)\in\arg\max_{x\in[0,L]}\bar{S}_G(D)x-\Gamma(x)$$
 
 如果 $\Gamma$ 严格凸，则：
 
-$$
-\tilde{w}^*(D)=\left[(\Gamma')^{-1}\{\bar{S}_G(D)\}\right]_0^L
-$$
+$$\tilde{w}^*(D)=\left[(\Gamma')^{-1}\{\bar{S}_G(D)\}\right]_0^L$$
 
 如果 $\Gamma(w)=\gamma w$ 是线性的，最优规则就是 bang-bang：
 
-$$
-\tilde{w}^*(D)=L\mathbf{1}\{\bar{S}_G(D)>\gamma\}
-$$
+$$\tilde{w}^*(D)=L\mathbf{1}\{\bar{S}_G(D)>\gamma\}$$
 
 于是：
 
@@ -418,15 +357,11 @@ $$
 
 法院和保险人不仅使用已有数据库，还能通过发现程序、专家报告、审计、模型文档检查等扩展记录。作者把这建模为选择证据实验 $q$，生成额外信号 $R_q$，法律信息变为：
 
-$$
-G(q)=\sigma(G_0,R_q)
-$$
+$$G(q)=\sigma(G_0,R_q)$$
 
 事实发现的价值为：
 
-$$
-\max_q V(q)-H(q)
-$$
+$$\max_q V(q)-H(q)$$
 
 如果更强事实发现的价值增量超过成本增量，则应使用。若事前审计日志能以更低成本提供同等信息，则可替代昂贵诉讼发现。
 
@@ -449,19 +384,13 @@ $$
 
 作者给出线性二次模型来分类责任强度。设：
 
-$$
-p_A(e)=\bar{p}_A-e,\quad p_P(a)=\bar{p}_P-a
-$$
+$$p_A(e)=\bar{p}_A-e,\quad p_P(a)=\bar{p}_P-a$$
 
-$$
-C(e)=\frac{e^2}{2\alpha},\quad G(a)=\frac{a^2}{2\beta}
-$$
+$$C(e)=\frac{e^2}{2\alpha},\quad G(a)=\frac{a^2}{2\beta}$$
 
 责任强度 $\lambda\in[0,1]$ 下预期责任为：
 
-$$
-T^\lambda(e,a)=\lambda L\{\sigma(\bar{p}_A-e)+\eta(\bar{p}_P-a)+\nu p_0\}
-$$
+$$T^\lambda(e,a)=\lambda L\{\sigma(\bar{p}_A-e)+\eta(\bar{p}_P-a)+\nu p_0\}$$
 
 参数含义：
 
@@ -479,13 +408,11 @@ $$
 
 最优责任份额为：
 
-$$
-\lambda^*
+$$\lambda^*
 =\left[
 \frac{L^2\alpha\sigma+r_1-k_1}
 {L^2(\alpha\sigma^2+\xi^2\beta\eta^2)+r_2+k_2}
-\right]_0^1
-$$
+\right]_0^1$$
 
 该式是全文政策直觉最集中的表达：
 
@@ -494,13 +421,9 @@ $$
 
 定义：
 
-$$
-A=L^2\alpha\sigma+r_1-k_1
-$$
+$$A=L^2\alpha\sigma+r_1-k_1$$
 
-$$
-D=L^2(\alpha\sigma^2+\xi^2\beta\eta^2)+r_2+k_2
-$$
+$$D=L^2(\alpha\sigma^2+\xi^2\beta\eta^2)+r_2+k_2$$
 
 则：
 
@@ -528,9 +451,7 @@ $$
 
 作者将 AI 防御性设计写成向量：
 
-$$
-b=(b_{reject},b_{warn},b_{refer},b_{test},b_{rx},b_{log})
-$$
+$$b=(b_{reject},b_{warn},b_{refer},b_{test},b_{rx},b_{log})$$
 
 它包括：
 
@@ -543,15 +464,11 @@ $$
 
 一般模型中，AI 开发者选择真实安全努力 $e$ 和防御性设计 $b$，患者选择 $a$，临床企业选择整合努力 $m$，学习状态为 $n$。伤害概率为：
 
-$$
-p(e,a,m,b,n)
-$$
+$$p(e,a,m,b,n)$$
 
 记录分布为：
 
-$$
-Z\sim F(\cdot\mid e,a,m,b,n),\quad G=G(b)
-$$
+$$Z\sim F(\cdot\mid e,a,m,b,n),\quad G=G(b)$$
 
 这意味着记录不再是外生事实，而是战略变量。
 
@@ -559,21 +476,13 @@ $$
 
 若开发者选择 $(e,b)$，患者选择 $a$，临床企业选择 $m$，要实施第一优，责任和内部契约系统必须在第一优处满足：
 
-$$
-T_e^D=Lp_e
-$$
+$$T_e^D=Lp_e$$
 
-$$
-(T_b^D)_\ell=L(p_b)_\ell\quad \text{for each component }\ell
-$$
+$$(T_b^D)_\ell=L(p_b)_\ell\quad \text{for each component }\ell$$
 
-$$
-T_m^H=Lp_m
-$$
+$$T_m^H=Lp_m$$
 
-$$
-T_a^P=0
-$$
+$$T_a^P=0$$
 
 其中：
 
@@ -596,53 +505,37 @@ $$
 
 真实伤害：
 
-$$
-p(e)=\bar{p}-e
-$$
+$$p(e)=\bar{p}-e$$
 
 开发者选择真实安全努力 $e$ 和记录设计 $b$。$b$ 提高形式合规，但不提高真实安全。成本为：
 
-$$
-C(e)=\frac{e^2}{2\alpha},\quad B(b)=\frac{b^2}{2\chi}
-$$
+$$C(e)=\frac{e^2}{2\alpha},\quad B(b)=\frac{b^2}{2\chi}$$
 
 社会福利为：
 
-$$
-W(e,b)=Le-\frac{e^2}{2\alpha}-\frac{b^2}{2\chi}
-$$
+$$W(e,b)=Le-\frac{e^2}{2\alpha}-\frac{b^2}{2\chi}$$
 
 第一优是：
 
-$$
-e^{FB}=\alpha L,\quad b^{FB}=0
-$$
+$$e^{FB}=\alpha L,\quad b^{FB}=0$$
 
 自生成丰富记录下，形式合规 $b$ 会削弱记录对真实安全的法律信息量：
 
-$$
-I(b)=1-\rho b
-$$
+$$I(b)=1-\rho b$$
 
 预期责任为：
 
-$$
-T^S(e,b)=L\{\bar{p}-I(b)e-\phi b\}
-$$
+$$T^S(e,b)=L\{\bar{p}-I(b)e-\phi b\}$$
 
 其中 $\phi b$ 是纯法律屏蔽：它降低可赔付索赔，但不降低真实风险。
 
 独立审计日志制度下：
 
-$$
-T^A(e,b)=L(\bar{p}-e)
-$$
+$$T^A(e,b)=L(\bar{p}-e)$$
 
 如果：
 
-$$
-\phi>\rho\alpha L
-$$
+$$\phi>\rho\alpha L$$
 
 则自生成记录制度会诱导 $b^S>0$ 且 $e^S<e^A$，福利低于独立审计制度。
 
@@ -652,19 +545,15 @@ $$
 
 若防御性设计是纯法律屏蔽，最优责任份额变为：
 
-$$
-\lambda^*
+$$\lambda^*
 =\left[
 \frac{L^2\alpha\sigma+r_1-k_1}
 {L^2(\alpha\sigma^2+\xi^2\beta\eta^2+\chi\phi^2)+r_2+k_2}
-\right]_0^1
-$$
+\right]_0^1$$
 
 相比前一指数，分母多了：
 
-$$
-\chi\phi^2
-$$
+$$\chi\phi^2$$
 
 这表示算法防御性设计的曲率成本。责任越容易诱导 AI 通过警告、转诊、拒诊、处方默认值或记录语言来降低法律暴露，而不是降低真实风险，最优责任份额越低。
 
@@ -672,9 +561,7 @@ $$
 
 AI 医疗的另一个特殊性是跨患者学习。每个病种 $j$ 有未知临床表现参数 $\theta_j$，每个病种 $k$ 的 encounter 可以产生关于 $j$ 的信号：
 
-$$
-X_{ijkt}=\theta_j+\varepsilon_{ijkt}
-$$
+$$X_{ijkt}=\theta_j+\varepsilon_{ijkt}$$
 
 信号精度取决于：
 
@@ -684,11 +571,9 @@ $$
 
 后验精度演化为：
 
-$$
-n_{j,t+1}
+$$n_{j,t+1}
 =(1-\delta_n)n_{jt}
-+\sum_k \Xi_{jk}\mu_k x_k(\lambda_k,n_t)\tau_k(\lambda_k,m_k,b_k)\varpi_k(\lambda_k,m_k,b_k)
-$$
++\sum_k \Xi_{jk}\mu_k x_k(\lambda_k,n_t)\tau_k(\lambda_k,m_k,b_k)\varpi_k(\lambda_k,m_k,b_k)$$
 
 责任对学习的影响可能为正，也可能为负：
 
@@ -697,13 +582,11 @@ $$
 
 动态学习项 $\Delta_k$ 在局部责任指数中进入分子：
 
-$$
-\lambda_k^*
+$$\lambda_k^*
 =\left[
 \frac{L_k^2\alpha_k\sigma_k+r_{1k}-k_{1k}+\Delta_k}
 {L_k^2(\alpha_k\sigma_k^2+\xi_k^2\beta_k\eta_k^2+\chi_k\phi_k^2)+r_{2k}+k_{2k}}
-\right]_0^1
-$$
+\right]_0^1$$
 
 因此，“学习外部性”并不自动支持豁免或严格责任，符号取决于责任如何影响采用、数据质量和代表性。
 
@@ -730,17 +613,13 @@ $$
 
 AI 医生的价值常常来自广覆盖，而不是单一病种。设 $J\subseteq K$ 是 AI 提供高强度责任或保修的病种集合。最优覆盖集合解决：
 
-$$
-J^*\in\arg\max_{J\subseteq K}\left\{\sum_{k\in J}\mu_k\Lambda_k+\Omega(J)\right\}
-$$
+$$J^*\in\arg\max_{J\subseteq K}\left\{\sum_{k\in J}\mu_k\Lambda_k+\Omega(J)\right\}$$
 
 其中 $\Lambda_k$ 是病种 $k$ 单独覆盖的增量价值，$\Omega(J)$ 是跨病种范围互补性。
 
 一个病种 $h$ 应加入覆盖集合，当且仅当：
 
-$$
-\mu_h\Lambda_h+\Omega(J\cup\{h\})-\Omega(J)\geq 0
-$$
+$$\mu_h\Lambda_h+\Omega(J\cup\{h\})-\Omega(J)\geq 0$$
 
 这解释了为什么 AI primary care 不适合只做很窄的产品保修。患者通常带着症状而不是已知诊断进入系统，如果保修只覆盖少数诊断，临床上会非常混乱。
 
@@ -759,20 +638,16 @@ $$
 
 设开发者 $D$ 和临床企业 $H$ 都影响伤害概率。患者面向的责任规则生成预期转移 $T$，法律责任份额为 $\rho_i$。要实现第一优，必须：
 
-$$
-\rho_i T_{x_i}(x^*)=Lp_{x_i}(x^*)\quad i\in\{D,H\}
-$$
+$$\rho_i T_{x_i}(x^*)=Lp_{x_i}(x^*)\quad i\in\{D,H\}$$
 
 如果单一外部责任无法同时满足两个主体的激励，就需要内部合同。企业责任有用的条件是：企业能够控制相关边际，或能通过内部记录、赔偿、审计、采购和保险把缺失激励传递给开发者、医生、护士、药师和流程管理者。
 
 企业整合相对 standalone AI 的效率条件是：
 
-$$
-\sum_{k\in K}\mu_k(v_k^E-v_k^S)
+$$\sum_{k\in K}\mu_k(v_k^E-v_k^S)
 -\sum_{k\in K}(F_k^E-F_k^S)
 \Omega^E-\Omega^S
-\geq 0
-$$
+\geq 0$$
 
 企业整合最有力的情形是：standalone AI 记录弱、患者不依从容易被误归因为 AI、损害严重、临床整合显著改善监测和归因。
 
@@ -780,9 +655,7 @@ $$
 
 企业整合也可能造成市场力量。作者引入 conduct parameter $\kappa_k\in[0,1]$：
 
-$$
-P_k(x,q)-c_k(q)=\kappa_k B_k x
-$$
+$$P_k(x,q)-c_k(q)=\kappa_k B_k x$$
 
 $\kappa_k=0$ 表示价格接受，越大代表市场力量越强。
 
@@ -809,31 +682,21 @@ $\kappa_k=0$ 表示价格接受，越大代表市场力量越强。
 
 药物块贡献：
 
-$$
-\lambda L_M\{\sigma^M(\bar{p}_M-s)+\eta^M(\bar{p}_H-u)-\phi^M b_M\}
-$$
+$$\lambda L_M\{\sigma^M(\bar{p}_M-s)+\eta^M(\bar{p}_H-u)-\phi^M b_M\}$$
 
 定义药物块的收益和成本：
 
-$$
-A_M=(L_M)^2\gamma\sigma^M
-$$
+$$A_M=(L_M)^2\gamma\sigma^M$$
 
-$$
-D_M=(L_M)^2\{\gamma(\sigma^M)^2+(\xi^M)^2\zeta(\eta^M)^2+\chi_M(\phi^M)^2\}
-$$
+$$D_M=(L_M)^2\{\gamma(\sigma^M)^2+(\xi^M)^2\zeta(\eta^M)^2+\chi_M(\phi^M)^2\}$$
 
 处方纳入后最优责任为：
 
-$$
-\lambda^{RX}=\frac{A+A_M}{D+D_M}
-$$
+$$\lambda^{RX}=\frac{A+A_M}{D+D_M}$$
 
 直接处方提高最优责任强度，当且仅当：
 
-$$
-\frac{A_M}{D_M}>\frac{A}{D}
-$$
+$$\frac{A_M}{D_M}>\frac{A}{D}$$
 
 直觉：如果处方错误高度可验证且 AI 可控制，责任应更强；如果药物风险主要来自患者依从、未完成检查、复杂禁忌或防御性处方，则责任应更弱或拆分。
 
@@ -846,15 +709,11 @@ $$
 
 如果规划者不确定真实记录分布、成本函数或防御性设计技术，可采用 max-min 鲁棒规则：
 
-$$
-\max_{\lambda\in[0,1]}\inf_{\vartheta\in\Theta}W(\lambda;\vartheta)
-$$
+$$\max_{\lambda\in[0,1]}\inf_{\vartheta\in\Theta}W(\lambda;\vartheta)$$
 
 鲁棒法律分数为：
 
-$$
-\bar{S}_G^R(D)=\inf_{\vartheta\in\Theta}E_\vartheta[S_{0,\vartheta}(D)\mid G,Y=1]
-$$
+$$\bar{S}_G^R(D)=\inf_{\vartheta\in\Theta}E_\vartheta[S_{0,\vartheta}(D)\mid G,Y=1]$$
 
 这意味着鲁棒责任只加载在最坏情形下仍然具有正法律分数的记录组件上。若一个信号到底代表 AI 过错还是患者不依从非常不稳定，高强度责任就脆弱；若记录稳健地区分边际责任，高强度责任更可取。
 

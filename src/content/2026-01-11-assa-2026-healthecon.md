@@ -4,14 +4,16 @@ date: "2026-01-11"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/t8BoXokVa1YV0NdRaamRFg"
+summary: "导览 2026 年美国经济学年会（ASSA）健康经济学分论坛重点论文，追踪医疗供给、医保定价与长期照护前沿。"
 ---
-![](/article-assets/wx-9083029bee66.png "null")
+
+![](/article-assets/wx-9083029bee66.png)
 
 美国经济学会年会（ASSA Annual Meeting）是全球规模最大、影响力最强的经济学学术会议之一。以下展示2026年ASSA中健康经济学相关论文。
 
-![](/article-assets/wx-8e620f935701.png "null")
+![](/article-assets/wx-8e620f935701.png)
 
-![](/article-assets/wx-4378a9e4fd57.png "null")
+![](/article-assets/wx-4378a9e4fd57.png)
 
 ## Mental Health Care and Its Impacts  
 心理健康护理及其影响
@@ -520,7 +522,7 @@ We demonstrate the utility of our approach through IV estimation of the causal e
 Geoffrey Schnorr, U.S. Military Academy  
 Konstantin Kunze, University of Rochester
 
-We study altruism among health care providers---the extent to which they consider the welfare of others when making treatment decisions---in a setting where choice of treatment quantity affects provider profit and public spending, but not patient health. In our setting, providers choose dosages of anticancer drugs around vial-size cutoffs. These drugs are dosed variably and packaged in large and expensive single-use vials ($1,180 for the average vial in our sample). A typical infusion uses a small number of vials and the excess in the last vial is thrown away. Because Medicare pays for the infused and discarded portion of the vial, costs increase substantially at vial-size cutoffs. Using bunching methods in Medicare claims data, we find that 9% of the 3.8 million claims in our sample have doses manipulated down across these cutoffs. Our results strongly suggest that providers sacrifice profit in order to lower costs for patients and/or Medicare. Treatment guidelines recommend this dose manipulation and state that small dose reductions (e.g., < 10%) are unlikely to affect health outcomes. 46% of claims in these narrow windows have their doses reduced. Using Medicare reimbursement rates, we can quantify that a provider who manipulates down foregoes$0.056 in profit for every $1 of reduced patient and Medicare expenses. This provides a novel revealed preference quantification of provider altruism.
+We study altruism among health care providers---the extent to which they consider the welfare of others when making treatment decisions---in a setting where choice of treatment quantity affects provider profit and public spending, but not patient health. In our setting, providers choose dosages of anticancer drugs around vial-size cutoffs. These drugs are dosed variably and packaged in large and expensive single-use vials ($1,180 for the average vial in our sample). A typical infusion uses a small number of vials and the excess in the last vial is thrown away. Because Medicare pays for the infused and discarded portion of the vial, costs increase substantially at vial-size cutoffs. Using bunching methods in Medicare claims data, we find that 9\% of the 3.8 million claims in our sample have doses manipulated down across these cutoffs. Our results strongly suggest that providers sacrifice profit in order to lower costs for patients and/or Medicare. Treatment guidelines recommend this dose manipulation and state that small dose reductions (e.g., < 10\%) are unlikely to affect health outcomes. 46\% of claims in these narrow windows have their doses reduced. Using Medicare reimbursement rates, we can quantify that a provider who manipulates down foregoes$0.056 in profit for every $1 of reduced patient and Medicare expenses. This provides a novel revealed preference quantification of provider altruism.
 
 我们研究了医疗服务提供者的利他主义行为---他们在做治疗决策时考虑他人福祉的程度---在治疗剂量的选择影响提供者利润和公共支出，但不影响患者健康的情况下。在我们的环境中，提供者围绕小瓶大小的阈值选择抗癌药物剂量。这些药物剂量不一，包装在大型且昂贵的一次性小瓶中（我们样本中平均每瓶为1180美元）。典型输液使用少量小瓶，最后一瓶多余的药瓶被丢弃。由于医疗保险支付注入和丢弃部分，在瓶子尺寸截止处成本显著增加。利用医疗保险理赔数据中的集束方法，我们发现样本中380万理赔中有9%的剂量在这些阈值内被调低。我们的结果强烈表明，提供者为了降低患者和/或医疗保险的成本，牺牲利润。治疗指南建议这种剂量调控，并指出小幅减少剂量（例如<10%）不太可能影响健康结果。在这些狭窄时间内，46%的理赔被减少剂量。利用医疗保险报销率，我们可以量化，作性降低剂量的提供者每减少1美元患者和医疗保险费用，就会放弃0.056美元的利润。这提供了一种新颖的偏好量化服务提供者利他主义。
 

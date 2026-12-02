@@ -4,7 +4,9 @@ date: "2024-02-07"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/yRdcuEezfmQX5FdmhZeacA"
+summary: "展示如何利用医保报销封顶线或起付线处的集聚效应（Bunching），识别患者与医疗机构的边际反应弹性。"
 ---
+
 > 原文信息：Yi Lu, Julie Shi, Wanyu Yang. _Expenditure response to health insurance policies: Evidence from kinks in rural China_.Journal of Public Economics. 178(2019),104049.https://doi.org/10.1016/j.jpubeco.2019.104049.
 
 ## Abstract
@@ -47,15 +49,15 @@ $$\begin{aligned}\end{aligned}$$
 
 $$\begin{aligned}H_{0}(m_{ij}) & =Pr(A_{ij}(2-c^{0})^{\alpha}\le m_{ij}) \\\\ & =Pr(A_{ij}\le\frac{m_{ij}}{(2-c^{0})^{\alpha}}) \\\\ & =F(\frac{m_{ij}}{(2-c^{0})^{\alpha}}) \\\\ & h_{0}(m_{ij})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}\end{aligned}$$
 
-接下来，考虑一个带有报销限额的医保报销制度，当总费用 $m_{ij}$ 超过政策拐点 $m^{⋆}$ 时，患者将面临更高的个人自付比例 $c^{1}$ ，根据式子 $(2)$ ，每次最优医疗支出为 $m_{ij}=A_{ij}(2-c^{1})^{\alpha}$ ，并令 $H(m_{ij})$ 和 $h(m_{ij})$ 分别是 $m_{ij}$ 的概率密度函数和累积分布函数。
+接下来，考虑一个带有报销限额的医保报销制度，当总费用 $m_{ij}$ 超过政策拐点 $m^{\star }$ 时，患者将面临更高的个人自付比例 $c^{1}$ ，根据式子 $(2)$ ，每次最优医疗支出为 $m_{ij}=A_{ij}(2-c^{1})^{\alpha}$ ，并令 $H(m_{ij})$ 和 $h(m_{ij})$ 分别是 $m_{ij}$ 的概率密度函数和累积分布函数。
 
 我们感兴趣的是此时 $m_{ij}$ 的概率密度分布，所以还是需要以 $A_{ij}$ 的角度来看，当 $m_{ij}<m^{∗}$ 时，对应有 $A_{ij}<m^{∗}/(2-c^{0})^{\alpha}$ ，当 $m_{ij}>m^{∗}$ 时，个体有两种策略选择，一种是按照 $m^{∗}$ 支出，另一种则是按照新的自付比例即 $m_{ij}=A_{ij}(2-c^{1})^{\alpha}$ ，基于效用最大化原则，对式子 $(1)$ 优化容易知道，当 $A_{ij}>m^{∗}/(2-c^{1})^{\alpha}$ 时，按照后一种方式决定医疗支出，当 $A_{ij}\in[m^{∗}/(2-c^{0})^{\alpha},m^{∗}/(2-c^{1})^{\alpha}]$ 时，按照前一种方式支出，从而可以得到 $m_{ij}$ 的累积分布函数：
 
-$$H(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=H_{0}(m_{ij}), & ifA_{ij}<m^{∗}/(2-c^{0})^{\alpha} \\\\ F(\frac{m^{∗}}{(2-c^{0})^{\alpha}})+m^{∗}∗\int_{A_{ij}}^{\frac{m^{∗}}{(2-c^{0})^{\alpha}}}f(A_{ij})d(A_{ij}), & ifA_{ij}\in[\frac{m^{∗}}{(2-c^{0})^{\alpha}},\frac{m^{∗}}{(2-c^{1})^{\alpha}}] \\\\ F(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=H_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}), & ifA_{ij}>m^{∗}/(2-c^{1})^{\alpha}\end{aligned}$$
+$$H(m_{ij})=\begin{aligned}F(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=H_{0}(m_{ij}), & ifA_{ij}<m^{∗}/(2-c^{0})^{\alpha} \\\\ F(\frac{m^{∗}}{(2-c^{0})^{\alpha}})+m^{∗}∗\int_{A_{ij}}^{\frac{m^{∗}}{(2-c^{0})^{\alpha}}}f(A_{ij})d(A_{ij}), & ifA_{ij}\in[\frac{m^{∗}}{(2-c^{0})^{\alpha}},\frac{m^{∗}}{(2-c^{1})^{\alpha}}] \\\\ F(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=H_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}), & ifA_{ij}>m^{∗}/(2-c^{1})^{\alpha}\end{aligned}$$
 
 令上式中的 $m^{∗}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}=m^{p}$ , $m_{ij}$ 的概率密度分布函数可以表示为：
 
-$$h(m_{ij})=⎧⎩⎨⎪⎪\begin{aligned}F^{'}(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}=h_{0}(m_{ij}), & ifm_{ij}<m^{∗} \\\\ \int_{m^{p}}^{m^{∗}}h_{0}(m)dm, & ifm_{ij}=m^{∗} \\\\ F^{'}(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=h_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}})∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}, & ifm_{ij}\ge m^{p}\end{aligned}$$
+$$h(m_{ij})=\begin{aligned}F^{'}(\frac{m_{ij}}{(2-c^{0})^{\alpha}})=\frac{f(\frac{m_{ij}}{(2-c^{0})^{\alpha}})}{(2-c^{0})^{\alpha}}=h_{0}(m_{ij}), & ifm_{ij}<m^{∗} \\\\ \int_{m^{p}}^{m^{∗}}h_{0}(m)dm, & ifm_{ij}=m^{∗} \\\\ F^{'}(\frac{m_{ij}}{(2-c^{1})^{\alpha}})=h_{0}(m_{ij}∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}})∗\frac{(2-c^{0})^{\alpha}}{(2-c^{1})^{\alpha}}, & ifm_{ij}\ge m^{p}\end{aligned}$$
 
 这两个分布函数是我自己推的，原文中并没有这么给出，主要是我觉得原文其实推导过程也挺模糊的，概率密度函数中其实写的不太规范，因为某个点的概率其实是0，这么写也是为了突出一个断点处的聚束(bunching)，通过前文的一些分析，其实也能知道对 $h_{0}(m_{ij})$ 分布中处于 $(m^{∗},m^{p})$ 的个体来说，由于其 $A_{ij}$ 处在一个特殊的区间，那他们都会将自己的费用支出调整至 $m^{∗}$ ，因此得到一个医疗费用支出的分布图如下（其中 $m^{∗}+\Delta m=m^{p}$ ）：
 
@@ -83,7 +85,7 @@ $$\begin{aligned}C_{n}(1+I[n>R]\frac{\hat{B}}{\sum_{\infty}^{n=R+1}C_{n}}) & =\s
 
 从而得到估计：
 
-$$\Delta\hat{m^{∗}}=\hat{B}/\overset{ˆ}{h_{0}(m^{∗})}=\frac{\hat{B}}{\sum_{R}^{d=-R}\hat{C_{d}}/(2R+1)}$$
+$$\Delta\hat{m^{∗}}=\hat{B}/\overset{^}{h_{0}(m^{∗})}=\frac{\hat{B}}{\sum_{R}^{d=-R}\hat{C_{d}}/(2R+1)}$$
 
 $$\hat{\alpha}=ln(\frac{\Delta\hat{m^{∗}}}{m^{∗}}+1)/ln(\frac{2-c^{0}}{2-c^{1}})$$
 

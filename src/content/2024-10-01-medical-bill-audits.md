@@ -4,7 +4,9 @@ date: "2024-10-01"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/AWa_2bDFvniFPhfAfEfF-w"
+summary: "探讨医保理赔账单审计在遏制欺诈与过度医疗中的真实效果及行政摩擦成本。"
 ---
+
 封图丨DailyBing
 
   
@@ -37,7 +39,7 @@ source_url: "https://mp.weixin.qq.com/s/AWa_2bDFvniFPhfAfEfF-w"
 
 第一项表示患者总效用对医院总效用的贡献，其中，因为医院是部分利他的，患者效用对医院效应是正向关系， $\alpha$ 是医院效用在患者效用和医院利润的边际替代率。
 
-后三项表示医院的利润来源，其中第一项是医保基金收入，每人次住院报销率恒定为 $R$ （这有点类似国内的按人头付费）；第二项是治疗成本，设定为凸函数；第三项是惩罚成本，当有低效益患者入院时（根据前文定义，这应该指的是当患者从住院治疗中获得的效用比较低时，即此时住院治疗并不是一个合适的治疗方式），医院同时面临医保机构和审计机构的惩罚成本，低效益患者数量定义为 $\pi(\tau)=\int_{ℎ_{–}}^{-\infty}P(x;\tau)dF(x)$ ，即患者真实效用 $x<ℎ_{–}$ 都属于低效益患者。
+后三项表示医院的利润来源，其中第一项是医保基金收入，每人次住院报销率恒定为 $R$ （这有点类似国内的按人头付费）；第二项是治疗成本，设定为凸函数；第三项是惩罚成本，当有低效益患者入院时（根据前文定义，这应该指的是当患者从住院治疗中获得的效用比较低时，即此时住院治疗并不是一个合适的治疗方式），医院同时面临医保机构和审计机构的惩罚成本，低效益患者数量定义为 $\pi(\tau)=\int_{ℎ_{-}}^{-\infty}P(x;\tau)dF(x)$ ，即患者真实效用 $x<ℎ_{-}$ 都属于低效益患者。
 
 医院通过选择 $\tau$ 的水平来使其效用最大化，图2描绘的是边际预期收益随 $\tau$ 变动的图形，在 $\tau^{∗}$ 右侧的阴影部分面积表示医院的预期总收益。当面临较高的审计成本 $\gamma$ 时，医院会提高住院门槛（从 $\tau^{∗}$ 转变到 $\tau^{'}$ ）。图（c）则说明减少噪音 $\sigma$ 边际收益曲线将变陡，根军Blackwell信息理论，期望的总收益将增加。![](/article-assets/wx-d1f4c78c4fe2.png)
 
@@ -115,5 +117,5 @@ source_url: "https://mp.weixin.qq.com/s/AWa_2bDFvniFPhfAfEfF-w"
 
 MAGGIE SHI
 
-This article examines the trade-offs of monitoring for wasteful public spending. By penalizing unnecessary spending, monitoring improves the quality of public expenditure and incentivizes firms to invest in compliance technology. I study a large Medicare program that monitored for unnecessary health care spending and consider its effect on government savings, provider behavior, and patient health. Every dollar Medicare spent on monitoring generated $24–$ 29 in government savings. The majority of savings stem from the deterrence of future care, rather than reclaimed payments from prior care. I do not find evidence that the health of the marginal patient is harmed, indicating that monitoring primarily deters low-value care. Monitoring does increase provider administrative costs, but these costs are mostly incurred up-front and include investments in technology to assess the medical necessity of care.  
+This article examines the trade-offs of monitoring for wasteful public spending. By penalizing unnecessary spending, monitoring improves the quality of public expenditure and incentivizes firms to invest in compliance technology. I study a large Medicare program that monitored for unnecessary health care spending and consider its effect on government savings, provider behavior, and patient health. Every dollar Medicare spent on monitoring generated $24-$ 29 in government savings. The majority of savings stem from the deterrence of future care, rather than reclaimed payments from prior care. I do not find evidence that the health of the marginal patient is harmed, indicating that monitoring primarily deters low-value care. Monitoring does increase provider administrative costs, but these costs are mostly incurred up-front and include investments in technology to assess the medical necessity of care.  
 JEL codes: H51, H83, I00, I13, I18, M42, M48.

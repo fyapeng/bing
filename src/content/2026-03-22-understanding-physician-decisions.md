@@ -4,7 +4,9 @@ date: "2026-03-22"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/hnl9NV1FHXJOl9qZXIgEqw"
+summary: "拆解医生面对相同症状却开出迥异处方的内在原因：技能差异、风险偏好、防御性医疗与诊疗惯性。"
 ---
+
 ![](/article-assets/wx-99ffe58ab026.png)
 
 大量研究使用复杂的数学公式来解释最佳的医疗决策，但即使是这些公式的倡导者也承认公式无法反映实际的诊疗状况，或者不太可能在实践中应用这些公式。
@@ -128,13 +130,13 @@ source_url: "https://mp.weixin.qq.com/s/hnl9NV1FHXJOl9qZXIgEqw"
 
 医生的决策规则很直觉：信号高于某个阈值就选密集治疗，低于阈值就选非密集治疗：
 
-$$t_{ij}={\begin{aligned}I, & T_{ij}\ge\tau_{j} \\\\ NI, & T_{ij}<\tau_{j}\end{aligned}$$
+$$t_{ij}=\begin{cases}I, & T_{ij}\ge\tau_{j} \\\\ NI, & T_{ij}<\tau_{j}\end{cases}$$
 
 其中  $\tau_{j}$  就是这个医生的决策阈值。效用最大化之后，最优阈值为：
 
 $$\tau_{∗}^{j}=\frac{b_{∗}^{j}}{\gamma_{2}^{j}}$$
 
-$$b_{∗}^{j}\equiv\frac{1}{2}(\operatorname{ln}⁡\frac{\Delta_{LNIj}}{\Delta_{HIj}}+\operatorname{ln}⁡\frac{p_{Lj}}{p_{Hj}})$$
+$$b_{∗}^{j}\equiv\frac{1}{2}(\operatorname{ln}\frac{\Delta_{LNIj}}{\Delta_{HIj}}+\operatorname{ln}\frac{p_{Lj}}{p_{Hj}})$$
 
 这个公式的核心直觉是： **$\gamma$  越高，信念和激励对决策的影响就越小**。为什么？因为你看得清楚的话就不需要猜——信号已经告诉你答案了，你的信念和偏好就不再重要。反过来， $\gamma$  低的时候，信号说不清楚，你只能靠信念和偏好来补——这时候你是保守还是激进、你对这类患者有什么先入之见，全都体现出来了。
 

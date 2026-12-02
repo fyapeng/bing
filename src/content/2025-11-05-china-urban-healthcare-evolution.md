@@ -4,7 +4,9 @@ date: "2025-11-05"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/U3XuxSIwVGhcXHJ4j417YQ"
+summary: "回顾中国城市医疗卫生体制从公费劳保、市场化转型到全民医保、零加成与支付方式改革的演进逻辑。"
 ---
+
 ![](/article-assets/wx-99ffe58ab026.png)
 
   

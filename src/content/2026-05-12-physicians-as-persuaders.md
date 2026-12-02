@@ -4,8 +4,8 @@ date: "2026-05-12"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/6dtPAcynLJzz8cZWaeHTSA"
+summary: "通过贝叶斯说服模型与中国医院理赔数据，揭示医保报销比例提高如何同时降低患者价格敏感度与对医生建议的怀疑。"
 ---
-### 封面：Edwina Pickles, _The Sydney Morning Herald_, “Bondi Beach Terror Attack,” Sydney, Australia, 14 December 2025. 2026 World Press Photo Contest, Asia-Pacific and Oceania, Singles. Source: World Press Photo.
 
 ### 导语
 
@@ -29,7 +29,7 @@ DOI：`10.1111/1756-2171.70041`
 
 关键词：asymmetric information, insurance, moral hazard, financial incentives, persuasion
 
-![](/article-assets/wx-d5cc51b590b0.png "null")
+![](/article-assets/wx-d5cc51b590b0.png)
 
 本文估计了一个贝叶斯说服模型，用来研究医生经济激励、患者共付率和信息不对称如何共同影响治疗选择。文章使用中国医保理赔数据，并利用医生报销激励和患者共付率的外生变化，发现当患者共付率更低时，医生对手术价格上升的反应更强。模型表明，较低共付率不仅降低患者价格敏感度，也会降低患者对医生建议的怀疑程度，从而使患者更容易被引导到不必要的治疗上。结构估计显示，对于一个手术选择具有较强裁量空间的疾病，已经接受手术的患者中，接近一半在充分知情情况下本不会选择手术。反事实分析进一步表明，虽然较低自付费用会直接改善患者福利，但更强的医生误导效应可能抵消其中很大一部分收益。
 
@@ -85,13 +85,13 @@ $F_{i}$  表示医生从手术相对非手术治疗中获得的额外经济激�
 
 在这个框架中，医生的最优推荐策略可以表示为一个 cutoff rule：
 
-$$p_{si}={\begin{aligned}1, & if\xi_{i}\ge c_{i}, \\\\ 0, & otherwise.\end{aligned}$$
+$$p_{si}=\begin{cases}1, & if\xi_{i}\ge c_{i}, \\\\ 0, & otherwise.\end{cases}$$
 
 也就是说，当医生掌握的信息表明患者手术收益高于某个阈值  $c_{i}$  时，医生推荐手术；否则推荐非手术。
 
 为什么会是 cutoff？直觉是，医生从手术中获得的收益随  $\xi_{i}$  上升而上升。如果医生把手术推荐给低  $\xi_{i}$  患者，却不给高  $\xi_{i}$  患者推荐手术，那么她可以把推荐对象从低收益患者换成高收益患者，在手术数量不变的情况下提高自身目标。因此，最优策略应当把手术集中推荐给  $\xi_{i}$  较高的患者。
 
-![](/article-assets/wx-28077f2c1377.png "null")
+![](/article-assets/wx-28077f2c1377.png)
 
 ### 服从约束
 
@@ -159,7 +159,7 @@ $ℎ^{-1}(\kappa_{i})$  是服从约束绑定时的 cutoff。它保证患者在�
 
 对本文最重要的是，新价格菜单提高了手术相对于非手术治疗的收费差异。由于医生收入中有一部分与医院收入相关，这一变化提高了医生推荐手术的经济激励。
 
-![](/article-assets/wx-e984b26b3df7.png "null")
+![](/article-assets/wx-e984b26b3df7.png)
 
 ### 保险差异
 
@@ -187,7 +187,7 @@ $$Y_{iℎt}=\alpha_{ℎ}+\eta_{t}+I_{i}+\beta D_{ℎ}Post_{t}+\lambda X_{it}+\va
 
 主要结果显示，政策后手术概率上升 11 个百分点，治疗费用上升约 597 美元，再入院率没有明显变化。
 
-![](/article-assets/wx-9220f1d17332.png "null")
+![](/article-assets/wx-9220f1d17332.png)
 
 ### 异质性方程
 
@@ -201,17 +201,17 @@ $$Y_{iℎt}=\alpha_{ℎ}+\eta_{t}+I_{i}+\rho_{1}I_{i}D_{ℎ}Post_{t}+\rho_{2}D_{
 
 ### 倒 U 型检验
 
-文章还检验手术概率与收费差异之间的非线性关系。由于患者只观察到实际选择治疗的费用，而没有同时观察到另一种治疗的反事实费用，作者先用收费回归构造手术和非手术治疗之间的预测收费差异  $\overset{ˆ}{\Delta T}_{iℎq}$ 。
+文章还检验手术概率与收费差异之间的非线性关系。由于患者只观察到实际选择治疗的费用，而没有同时观察到另一种治疗的反事实费用，作者先用收费回归构造手术和非手术治疗之间的预测收费差异  $\overset{^}{\Delta T}_{iℎq}$ 。
 
 随后估计：
 
-$$Pr(s_{i}=1)=\Phi(\alpha_{ℎ}+\eta_{q}+\pi_{1}X_{i}+\pi_{2}y_{i}\overset{ˆ}{\Delta T}_{iℎq}+\pi_{3}\overset{ˆ}{\Delta T}_{ 2}^{iℎq}+\pi_{4}\overset{ˆ}{\Delta T}_{ 3}^{iℎq}+\pi_{5}\overset{ˆ}{\Delta T}_{iℎq})$$
+$$Pr(s_{i}=1)=\Phi(\alpha_{ℎ}+\eta_{q}+\pi_{1}X_{i}+\pi_{2}y_{i}\overset{^}{\Delta T}_{iℎq}+\pi_{3}\overset{^}{\Delta T}_{ 2}^{iℎq}+\pi_{4}\overset{^}{\Delta T}_{ 3}^{iℎq}+\pi_{5}\overset{^}{\Delta T}_{iℎq})$$
 
-其中， $\Phi$  是标准正态分布函数， $y_{i}\overset{ˆ}{\Delta T}_{iℎq}$  是患者相对自付价格。由于预测收费差异可能受未观测患者特征影响，作者使用政策变化及其与患者特征的交互作为工具变量。
+其中， $\Phi$  是标准正态分布函数， $y_{i}\overset{^}{\Delta T}_{iℎq}$  是患者相对自付价格。由于预测收费差异可能受未观测患者特征影响，作者使用政策变化及其与患者特征的交互作为工具变量。
 
 估计结果支持倒 U 型关系：当利益冲突较弱时，手术概率随收费差异上升；当收费差异超过一定阈值后，手术概率反而下降。
 
-![](/article-assets/wx-bdbb66176e0f.png "null")
+![](/article-assets/wx-bdbb66176e0f.png)
 
 ## 结构估计
 
@@ -235,15 +235,15 @@ $$c_{∗}^{i}(X_{iℎq},y_{i},\Delta T_{iℎq},\varepsilon_{i})=max{-\lambda^{-1
 
 ### 控制函数
 
-因为  $\overset{ˆ}{\Delta T}_{iℎq}$  可能与未观测患者特征相关，作者使用控制函数方法。第一阶段为：
+因为  $\overset{^}{\Delta T}_{iℎq}$  可能与未观测患者特征相关，作者使用控制函数方法。第一阶段为：
 
-$$\overset{ˆ}{\Delta T}_{iℎq}=\theta_{1}X_{iℎq}+\theta_{2}y_{i}+\pi Z_{ℎq}+\nu_{iℎq}$$
+$$\overset{^}{\Delta T}_{iℎq}=\theta_{1}X_{iℎq}+\theta_{2}y_{i}+\pi Z_{ℎq}+\nu_{iℎq}$$
 
 其中， $Z_{ℎq}=D_{ℎ}Post_{t}$  是政策工具变量。直觉上，估计依赖政策变化带来的收费差异变化，而不是患者未观测健康状态导致的费用差异。
 
 带控制函数后的 cutoff 为：
 
-$$c_{∗}^{i}(X_{iℎq},y_{i},\overset{ˆ}{\Delta T}_{iℎq},\overset{ˆ}{\nu}_{iℎq})=max{-\lambda^{-1}(\alpha y_{i}\overset{ˆ}{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{1}\overset{ˆ}{\nu}_{iℎq}),(\alpha y_{i}-\beta)\overset{ˆ}{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{2}\overset{ˆ}{\nu}_{iℎq}}$$
+$$c_{∗}^{i}(X_{iℎq},y_{i},\overset{^}{\Delta T}_{iℎq},\overset{^}{\nu}_{iℎq})=max{-\lambda^{-1}(\alpha y_{i}\overset{^}{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{1}\overset{^}{\nu}_{iℎq}),(\alpha y_{i}-\beta)\overset{^}{\Delta T}_{iℎq}+\gamma X_{iℎq}+\mu_{2}\overset{^}{\nu}_{iℎq}}$$
 
 模型用极大似然估计，并用 bootstrap 计算标准误。
 
@@ -273,7 +273,7 @@ $$c_{∗}^{i}(X_{iℎq},y_{i},\overset{ˆ}{\Delta T}_{iℎq},\overset{ˆ}{\nu}_{
 
 因此，约 3.7 个百分点的患者因为信息不对称而接受手术。换算到已经接受手术的患者中，约 45% 在充分知情情况下本不会选择手术。
 
-![](/article-assets/wx-b3e3b7f0bae1.png "null")
+![](/article-assets/wx-b3e3b7f0bae1.png)
 
 ### 道德风险与误导
 
@@ -340,7 +340,7 @@ $$c_{∗}^{i}(X_{iℎq},y_{i},\overset{ˆ}{\Delta T}_{iℎq},\overset{ˆ}{\nu}_{
 
 结论很直接：降低患者自付比例会带来风险保护和福利收益，但如果同时增强医生误导，福利收益会被大幅抵消。
 
-![](/article-assets/wx-bb1ee61e5e11.png "null")
+![](/article-assets/wx-bb1ee61e5e11.png)
 
 ### 薪酬反事实
 

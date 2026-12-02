@@ -4,7 +4,9 @@ date: "2024-04-14"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/Zm9ZajA4Qg8KqGqz2VCYPw"
+summary: "精读两篇关于医疗保险设计与事后道德风险识别的核心论文，理解价格弹性与临床必要性的边界。"
 ---
+
 # 1.降低自付费用与前瞻性医疗道德风险
 
 > 原文信息：Naimi Johansson, Sonja C. de New, Johannes S. Kunz, Dennis Petrie, Mikael Svensson, 2023, “Reductions in out-of-pocket prices and forward-looking moral hazard in health care demand”, Journal of Health Economics, 87, 102710.

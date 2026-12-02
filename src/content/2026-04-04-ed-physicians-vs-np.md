@@ -4,8 +4,10 @@ date: "2026-04-04"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/Djwy24jdMJW4AQGnTQLKHw"
+summary: "利用急诊科随机排班数据，比较执业医生与高级执业护师（NP）在检查强度、住院率与患者结局上的生产率差异。"
 ---
-![](/article-assets/wx-b2860a1dd9c6.png "null")
+
+![](/article-assets/wx-b2860a1dd9c6.png)
 
 ### **The Productivity of Professions: Evidence from the Emergency Department**
 
@@ -20,13 +22,13 @@ Yiqun Chen (UIC / NBER)
 -   • **样本规模**：约110万次急诊就诊，覆盖44个急诊科，1,348名医生和156名执业护士（NP）
     
 
-![](/article-assets/wx-4ac981a7f95e.png "null")
+![](/article-assets/wx-4ac981a7f95e.png)
 
 **Abstract**: This paper studies the productivity of nurse practitioners (NPs) and physicians, two professions performing overlapping tasks but with starkly different backgrounds, training, and pay. Using quasi-experimental variation in patient assignment to NPs versus physicians in Veterans Health Administration emergency departments, we find that, on average, NPs use more resources and exhibit a higher 30-day preventable hospitalization rate than physicians. However, the NP-physician performance difference varies by case complexity and severity. Importantly, even larger productivity variation exists within each profession, leading to substantial overlap between the productivity distributions of the two professions; NPs outperform physicians in 38 percent of random pairs. (JEL I11, I18, J24, J44, M53)
 
 本文研究了执业护士（Nurse Practitioners, NPs）和医生这两类职业的生产率差异。二者承担着重叠的工作任务，但在教育背景、培训时长和薪酬方面存在显著差异。利用退伍军人健康管理局（VHA）急诊科中患者准随机分配给NP或医生的自然实验变异，我们发现：平均而言，NP使用更多的医疗资源，且30天可预防住院率高于医生。然而，NP与医生之间的绩效差距随病例的复杂性和严重程度而变化。更重要的是，每个职业**内部**的生产率变异甚至大于两个职业**之间**的生产率差异，导致两个职业的生产率分布存在大量重叠——在随机配对中，NP有38%的概率优于医生。
 
-![](/article-assets/wx-a2c8c3636bca.png "null")
+![](/article-assets/wx-a2c8c3636bca.png)
 
 ## 制度背景
 
@@ -57,7 +59,7 @@ Yiqun Chen (UIC / NBER)
 4.  4. **代表性**：全国约13%的急诊就诊由NP接诊（2019年数据），约4%的NP从事急诊工作，接近急诊医学专科医生的比例（5%）。
     
 
-![](/article-assets/wx-a2a3d4e441e7.png "null")
+![](/article-assets/wx-a2a3d4e441e7.png)
 
 ## 主要发现
 
@@ -125,7 +127,7 @@ Yiqun Chen (UIC / NBER)
 -   • 这种分配方向与最优技能-任务匹配（skill-task matching）一致。
     
 
-![](/article-assets/wx-37278e9b9fdb.png "null")
+![](/article-assets/wx-37278e9b9fdb.png)
 
 ## 实证策略
 
@@ -162,11 +164,11 @@ $$NP_{i}=\lambda Z_{i}+\mathbf{T}_{i}\zeta+\mathbf{X}_{\mathbf{i}}\gamma+\mathbf
 
 **（1）相关性（Relevance）**
 
-![](/article-assets/wx-aac1cf014e22.png "null")
+![](/article-assets/wx-aac1cf014e22.png)
 
   
 
-![](/article-assets/wx-c63331343441.png "null")
+![](/article-assets/wx-c63331343441.png)
 
   
 
@@ -182,7 +184,7 @@ NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班�
 
 证据一：患者特征的平衡性检验
 
-![](/article-assets/wx-0ab5474de8b0.png "null")
+![](/article-assets/wx-0ab5474de8b0.png)
 
   
 
@@ -190,7 +192,7 @@ NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班�
 
 证据二：IV估计对控制变量的稳定性
 
-![](/article-assets/wx-48a9ebd78350.png "null")
+![](/article-assets/wx-48a9ebd78350.png)
 
   
 
@@ -209,11 +211,11 @@ NP值班数量的分布显示了充分的变异：38.1%的ED-天没有NP值班�
 
 值班医生和NP特征的平衡性
 
-![](/article-assets/wx-f28e6699546b.png "null")
+![](/article-assets/wx-f28e6699546b.png)
 
   
 
-![](/article-assets/wx-e9a5b095748a.png "null")
+![](/article-assets/wx-e9a5b095748a.png)
 
   
 
@@ -245,7 +247,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 其中 $𝟏(Group_{i}=g)$ 是按复杂度或严重度分组的指示变量，用 $Z_{i}$ 与分组指示变量的交互项作为工具变量。
 
-![](/article-assets/wx-12b31cc2fce7.png "null")
+![](/article-assets/wx-12b31cc2fce7.png)
 
   
 
@@ -255,15 +257,15 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 在获得提供者层面的估计效应及其标准误后，文章应用了**Efron (2016)提出、Kline, Rose, and Walters (2022)改编的非参数经验贝叶斯反卷积（deconvolution）方法**，从含有估计噪声的提供者效应中提取出真实的生产率分布。这一方法的核心是：先估计提供者z分数（效应/标准误）的分布，再从z分数密度函数中恢复出提供者效应的分布。
 
-![](/article-assets/wx-4970f6c5058c.png "null")
+![](/article-assets/wx-4970f6c5058c.png)
 
   
 
-![](/article-assets/wx-eea16fb283d8.png "null")
+![](/article-assets/wx-eea16fb283d8.png)
 
   
 
-![](/article-assets/wx-bf3d2869a8ba.png "null")
+![](/article-assets/wx-bf3d2869a8ba.png)
 
 ## 反事实政策分析
 
@@ -282,7 +284,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 当医生供给不足时，雇用NP以增加提供者供给、减少等待时间可能仍然是必要的且有效率的。文章估计，因雇用NP而减少等待时间所增加的总支出中，约九成来自NP更高的医疗资源使用，仅一成来自NP的额外工资成本。
 
-![](/article-assets/wx-e40ad0d38be4.png "null")
+![](/article-assets/wx-e40ad0d38be4.png)
 
 ## 数据与关键变量
 
@@ -328,7 +330,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 -   • 后续感染复诊和阿片使用障碍
     
 
-![](/article-assets/wx-69b5f6a10d4a.png "null")
+![](/article-assets/wx-69b5f6a10d4a.png)
 
 ## 核心表格和图形指引
 
@@ -336,7 +338,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 展示总样本、NP接诊和医生接诊患者的特征对比。NP接诊的患者系统性地更健康。
 
-![](/article-assets/wx-9090949945c9.png "null")
+![](/article-assets/wx-9090949945c9.png)
 
   
 
@@ -344,7 +346,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 **本文核心结果表**。对比OLS（Panel A）、Reduced-form（Panel B）和IV（Panel C）估计。OLS和IV的符号完全相反，戏剧性地展示了选择偏误的严重性。
 
-![](/article-assets/wx-fd64447bb405.png "null")
+![](/article-assets/wx-fd64447bb405.png)
 
   
 
@@ -352,7 +354,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 展示NP-医生绩效差距如何随提供者条件特异性经验和一般性经验变化。
 
-![](/article-assets/wx-cc8604e83f13.png "null")
+![](/article-assets/wx-cc8604e83f13.png)
 
   
 
@@ -360,7 +362,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 展示NP在会诊、CT、X光、阿片类和抗生素处方上的差异。
 
-![](/article-assets/wx-95b7694cf111.png "null")
+![](/article-assets/wx-95b7694cf111.png)
 
   
 
@@ -368,7 +370,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 **本文最丰富的异质性结果表**。按Elixhauser合并症四分位、按诊断预测30天死亡率（<95th vs. ≥95th百分位）、按具体严重疾病（脓毒症、中风、心肌梗死、心衰）分组。
 
-![](/article-assets/wx-1339ddb52ccb.png "null")
+![](/article-assets/wx-1339ddb52ccb.png)
 
   
 
@@ -376,11 +378,11 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 
 实际结果和预测结果对工具变量的关系。实际结果随NP数量增加而恶化，预测结果（反映患者构成）保持平坦——完美的识别证据。
 
-![](/article-assets/wx-2d146f58cd9c.png "null")
+![](/article-assets/wx-2d146f58cd9c.png)
 
   
 
-![](/article-assets/wx-5f9ad664bf87.png "null")
+![](/article-assets/wx-5f9ad664bf87.png)
 
 ## 思考与启示
 
@@ -471,7 +473,7 @@ $$+\mathbf{T}_{i}\eta+\mathbf{X}_{\mathbf{i}}\beta+\varepsilon_{\mathbf{i}} (�
 4.  4. **成本效益分析的完整性**：文章的反事实分析仅考虑了医疗支出和工资成本，未计入患者的健康损失或收益的货币化价值。一个完整的福利分析需要对可预防住院等结果赋予货币价值。
     
 
-![](/article-assets/wx-4aef82c82b5c.png "null")
+![](/article-assets/wx-4aef82c82b5c.png)
 
 ## 总结
 

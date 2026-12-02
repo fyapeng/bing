@@ -4,7 +4,9 @@ date: "2026-05-13"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/NonUcPaHM3ncjI3kgF5UWA"
+summary: "综述近期 NBER 关于人工智能在临床分诊、影像识别、病历生成与医疗资源配置中的应用与制度挑战。"
 ---
+
 # 2026 年春季 NBER 会议
 
 ## 人工智能在医疗健康领域的应用

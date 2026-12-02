@@ -4,7 +4,9 @@ date: "2025-01-18"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/38hYjpgRTmITwmfLVOfkFw"
+summary: "整理 Journal of Economic Perspectives 面向课堂教学推荐的健康经济学经典文献与政策读本。"
 ---
+
 ![](/article-assets/wx-21dc313c677f.png)
 
   ▼◆■

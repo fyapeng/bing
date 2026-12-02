@@ -4,7 +4,9 @@ date: "2026-07-30"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/NUzFE1Aie5Svn_JsvlCZww"
+summary: "系统梳理 2026 年 NBER Summer Institute 健康经济学专场 18 篇最新论文，聚焦医生认知负荷、医保纵向整合与诊疗规范。"
 ---
+
 2026 年 NBER Summer Institute 的“健康经济学”（Economics of Health）专题于 7 月 29—30 日举行，两天各安排九篇论文，共十八篇。
 
 本文依据两场 NBER 官方 YouTube 回放的自动字幕整理。

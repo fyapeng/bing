@@ -4,7 +4,9 @@ date: "2025-11-03"
 target: "healthecon"
 themes: ["病痛"]
 source_url: "https://mp.weixin.qq.com/s/n_xio4v9wUbtpfkxsDIh4w"
+summary: "拆解药品从研发激励、专利保护、招标采购到医院加成的定价链条，厘清“药价虚高”背后的制度成因。"
 ---
+
 ![](/article-assets/wx-99ffe58ab026.png)
 
 # 管制的内生性及其后果
