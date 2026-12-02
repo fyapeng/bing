@@ -142,9 +142,9 @@ $$b_{∗}^{j}\equiv\frac{1}{2}(\operatorname{ln}⁡\frac{\Delta_{LNIj}}{\Delta_{
 
 由此，诊断质量可以用ROC曲线上的两个指标衡量：
 
-$$TPR_{j}=\Phi(\gamma_{j}(1-\tau_{j}))$$
+$$TPR_{j}=\Phi(\gamma_{j}(1-\tau_{j})) \text{（真阳性率）}$$
 
-$$FPR_{j}=\Phi(\gamma_{j}(-1-\tau_{j}))$$
+$$FPR_{j}=\Phi(\gamma_{j}(-1-\tau_{j})) \text{（假阳性率）}$$
 
 $\gamma$  越高，ROC曲线越靠近左上角（诊断越准确）； $\gamma$  趋于零，曲线退化为45°对角线（完全无信息，跟抛硬币无异）。
 
@@ -322,8 +322,3 @@ fyapeng.com/doctors
 -   • Bundorf, M.K. & Polyakova, M. (2024). AI and Decision Making: Prediction or Preferences? In Agrawal et al.
     
 -   • Dranove, D. & Garthwaite, C. (2024). AI, the Health Care Value Chain, and the Future of the Physician. In Agrawal et al.
-    
-
-  
-
-![](/article-assets/wx-bec3c4a6bfe7.gif)

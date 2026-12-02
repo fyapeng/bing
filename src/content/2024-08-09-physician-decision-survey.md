@@ -99,8 +99,4 @@ Currie et al.(2024)试图采用一个简单的模型将最近关于医生决策�
 **SES** : Socioeconomic status  
 **SSRI** : Selective Serotonin Reuptake Inhibitor  
 **VHA** : Veterans Health Administration (United States)  
-**VS** : Vital Statistics  
-
-  
-
-![](/article-assets/wx-5da8920610dc.gif)
+**VS** : Vital Statistics

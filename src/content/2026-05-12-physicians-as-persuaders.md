@@ -63,7 +63,7 @@ $$\kappa_{i}=k(y_{i}\cdot\Delta T_{i},X_{i}), \Delta T_{i}=T_{is}-T_{id}$$
 
 如果患者完全知道  $\xi_{i}$ ，那么其最优决策很简单：
 
-$$⟺ \xi_{i}\ge\kappa_{i}$$
+$$\text{选择手术} ⟺ \xi_{i}\ge\kappa_{i}$$
 
 但现实中，医生比患者更了解  $\xi_{i}$ 。患者知道医生可能有偏，但仍需要依赖医生的诊断和建议。
 
@@ -85,7 +85,7 @@ $F_{i}$  表示医生从手术相对非手术治疗中获得的额外经济激�
 
 在这个框架中，医生的最优推荐策略可以表示为一个 cutoff rule：
 
-$$p_{si}={\begin{aligned}1, & if\xi_{i}\ge c_{i}, \\\\ 0, & otherwise.\end{aligned}$$
+$$p_{si}={\begin{aligned}1, & \text{if}\xi_{i}\ge c_{i}, \\\\ 0, & \text{otherwise.}\end{aligned}$$
 
 也就是说，当医生掌握的信息表明患者手术收益高于某个阈值  $c_{i}$  时，医生推荐手术；否则推荐非手术。
 
@@ -109,7 +109,7 @@ $$E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge0$$
 
 $$max_{c_{i}}[1-G(c_{i})]\cdot[E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}+F_{i}]$$
 
-$$s.t. E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge0, E(\xi_{i} \mid \xi_{i}<c_{i})-\kappa_{i}\le0$$
+$$\text{s.t.} E(\xi_{i} \mid \xi_{i}\ge c_{i})-\kappa_{i}\ge0, E(\xi_{i} \mid \xi_{i}<c_{i})-\kappa_{i}\le0$$
 
 由于医生在样本设定中总是从手术中获得更高经济收益，主要绑定的是手术推荐时的服从约束。医生可以向患者推荐更多手术，但不能推荐得太离谱，否则患者会怀疑并拒绝。
 
@@ -450,5 +450,3 @@ Kamenica, E. (2019). Bayesian Persuasion and Information Design. Annual Review o
 Decker, C. (2022). What's in an Airbnb Five-Star Rating? An Empirical Model of Bayesian Persuasion.
 
 Vatter, B. (2025). Quality Disclosure and Regulation: Scoring Design in Medicare Advantage. Econometrica.
-
-![](/article-assets/wx-bec3c4a6bfe7.gif)
