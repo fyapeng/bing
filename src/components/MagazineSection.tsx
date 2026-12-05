@@ -144,10 +144,10 @@ export function MagazineSection() {
               <span>BODY SYSTEMS ATLAS · 参考《默克诊疗手册》</span>
             </div>
             <h2 className="font-editorial text-[24px] sm:text-[28px] font-bold">
-              全身各系统疾病机制查询（v1 原型）
+              人体系统疾病图谱
             </h2>
             <p className="text-[14.5px] leading-[1.78] text-[#575652]">
-              围绕人体器官系统梳理生物化学机制、临床核心表现与医疗制度对照（仅作知识学习与跨学科研究参考，不作临床诊疗建议）。
+              按器官系统浏览常见疾病的发病机制与临床表现。
             </p>
           </div>
 
@@ -203,10 +203,6 @@ export function MagazineSection() {
                   <p>
                     <span className="font-semibold text-[#1A464E]">临床要点：</span>
                     {c.clinical}
-                  </p>
-                  <p>
-                    <span className="font-semibold text-[#C96442]">制度与经济学对照：</span>
-                    {c.econLink}
                   </p>
                 </div>
               </div>
