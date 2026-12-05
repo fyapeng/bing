@@ -19,8 +19,12 @@ export function PublicManual() {
 
   return <section className="hall-sheet public-manual">
     <a href="/">← 返回病厅</a>
-    <h1>医学资料查询</h1>
-    <p>按病名、简称或章节查找《默克诊疗手册》2014 年中文版的卷册和印刷页码。</p>
+    <h1>申椿诊疗手册 · Sencium Medical Manual</h1>
+    <div className="manual-handoff">
+      <p>常见疾病症状体征、检查诊断、常规治疗参考，以及实验室正常参考值与医学换算检索已整合至申椿诊疗手册独立站点。</p>
+      <a className="manual-cta" href="https://med.sencium.org/">前往申椿诊疗手册 · Sencium Medical Manual →</a>
+    </div>
+    <p>按病名、简称或章节浏览原《默克诊疗手册》2014 年中文版目录索引：</p>
     <label>检索目录
       <input type="search" value={term} onChange={e => setTerm(e.target.value)} placeholder="例如：房颤、胃肠道疾病"/>
     </label>

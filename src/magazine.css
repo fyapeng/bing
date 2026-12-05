@@ -128,3 +128,7 @@ body:has(.magazine dialog[open]) { overflow: hidden; }
 .public-manual h2 { font-size: 22px; margin-block: 22px 6px; }
 .public-manual li { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; border-top: 1px solid var(--line); padding-block: 8px; }
 .public-manual li span:last-child, .public-manual [role=status] { color: var(--muted); }
+.manual-handoff { margin-block: 16px 24px; padding: 18px 20px; background: var(--tint); border: 1px solid var(--line); display: grid; gap: 12px; }
+.manual-handoff p { margin: 0; line-height: 1.75; }
+.manual-cta { width: fit-content; color: var(--accent); font-weight: 600; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.manual-cta:hover { text-decoration: underline; }

@@ -139,9 +139,9 @@ export function MagazineSection() {
       <section className="rounded-3xl bg-[#F0EFEA] border border-black/10 p-6 sm:p-10 space-y-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-2 font-mono-tab text-[12px] tracking-[0.16em] uppercase text-[#1A464E]">
+            <div className="inline-flex items-center gap-2 font-mono-tab text-[12px] tracking-[0.06em] text-[#1A464E]">
               <Microscope className="w-4 h-4" />
-              <span>BODY SYSTEMS ATLAS · 参考《默克诊疗手册》</span>
+              <a href="https://med.sencium.org/" className="hover:underline">申椿诊疗手册 · Sencium Medical Manual</a>
             </div>
             <h2 className="font-editorial text-[24px] sm:text-[28px] font-bold">
               人体系统疾病图谱

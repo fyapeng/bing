@@ -26,15 +26,15 @@ const ECOSYSTEM_BAR = [
   { label: '老', url: 'https://lao.sencium.org/', key: 'lao' },
   { label: '病', url: 'https://bing.sencium.org/', key: 'bing' },
   { label: '死', url: 'https://si.sencium.org/', key: 'si' },
-  { label: '学堂', url: 'https://senecon.sencium.org/', key: 'senecon' },
+  { label: '学堂', url: 'https://ocw.sencium.org/', key: 'ocw' },
   { label: '方法', url: 'https://methods.sencium.org/', key: 'methods' },
 ];
 
 const CROSS_LINKS = [
   {
-    "label": "实证研究方法",
-    "desc": "医学研究背后的因果识别与计量工具",
-    "url": "https://methods.sencium.org/"
+    "label": "申椿诊疗手册 · Sencium Medical Manual",
+    "desc": "常见疾病症状、检查诊断、治疗参考与医学换算",
+    "url": "https://med.sencium.org/"
   },
   {
     "label": "健康经济学观察",
@@ -42,7 +42,7 @@ const CROSS_LINKS = [
     "url": "https://healthecon.sencium.org/"
   },
   {
-    "label": "申椿 · 死亡",
+    "label": "申椿 · 死 · Sencium Mortality",
     "desc": "当医疗触及边界：有限与告别",
     "url": "https://si.sencium.org/"
   }
@@ -260,7 +260,7 @@ function Header({ onOpenSearch }: { onOpenSearch: () => void }) {
 
 function HomeView() {
   useEffect(() => {
-    document.title = '申椿 · 病痛';
+    document.title = '申椿 · 病 · Sencium Illness';
   }, []);
 
   return (
@@ -273,9 +273,9 @@ function HomeView() {
         <div className="max-w-[1200px] mx-auto px-6 pt-14 pb-14 relative">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-5 animate-rise">
-              <div className="inline-flex items-center gap-2 font-mono-tab text-[12px] tracking-[0.18em] uppercase" style={{ color: '#1A464E' }}>
+              <div className="inline-flex items-center gap-2 font-mono-tab text-[12px] tracking-[0.08em]" style={{ color: '#1A464E' }}>
                 <span className="w-6 h-[1.5px] inline-block" style={{ backgroundColor: '#1A464E' }} />
-                ILLNESS & HEALTH ECONOMICS · 清醒医学
+                清醒医学 · Sencium Illness
               </div>
               <h1 className="font-editorial text-[28px] sm:text-[36px] font-bold leading-[1.28] tracking-[-0.02em] [text-wrap:balance]">
                 疾病、医院与公共医疗
@@ -313,7 +313,7 @@ function ArticleView() {
   const [lightboxSrc, setLightboxSrc] = useState<string | null>(null);
 
   useEffect(() => {
-    document.title = article ? `${article.title} · 申椿 · 病痛` : '申椿 · 病痛';
+    document.title = article ? `${article.title} · 申椿 · 病` : '申椿 · 病 · Sencium Illness';
   }, [article]);
 
   useEffect(() => {
